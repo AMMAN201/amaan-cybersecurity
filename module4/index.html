@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/amaan-cybersecurity/">
+  <title>Module 4: What To Do If Hacked | Amaan Cybersecurity</title>
+  <meta name="description" content="A calm action plan for securing accounts after a hack.">
+  <meta property="og:title" content="What To Do If Hacked | Amaan Cybersecurity">
+  <meta property="og:description" content="Follow a calm five-step plan to secure and recover an account.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-card.svg">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("amaanTheme");
+        let parsed = saved;
+        try { parsed = JSON.parse(saved); } catch (error) {}
+        const systemDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const theme = parsed === "dark" || parsed === "light" ? parsed : systemDark ? "dark" : "light";
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="module4/index.html#main" data-i18n-en="Skip to content" data-i18n-ar="تجاوز إلى المحتوى">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Amaan Cybersecurity home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-title"><span>Amaan / أمان</span><small>Cybersecurity</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" data-i18n-en="Menu" data-i18n-ar="القائمة">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n-en="Home" data-i18n-ar="الرئيسية">Home</a></li>
+        <li><a href="module1/index.html" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</a></li>
+        <li><a href="module2/index.html" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</a></li>
+        <li><a href="module3/index.html" data-i18n-en="Social" data-i18n-ar="التواصل">Social</a></li>
+        <li><a aria-current="page" href="module4/index.html" data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</a></li>
+        <li><a href="resources/index.html" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</a></li>
+        <li><a href="contact/index.html" data-i18n-en="Contact" data-i18n-ar="تواصل">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" data-theme-light-label-en="Light" data-theme-light-label-ar="فاتح" data-theme-dark-label-en="Dark" data-theme-dark-label-ar="داكن" data-theme-light-aria-en="Light mode active. Switch to dark mode" data-theme-light-aria-ar="الوضع الفاتح مفعل. بدّل إلى الوضع الداكن" data-theme-dark-aria-en="Dark mode active. Switch to light mode" data-theme-dark-aria-ar="الوضع الداكن مفعل. بدّل إلى الوضع الفاتح">
+        <span class="theme-toggle-icon" aria-hidden="true"></span>
+        <span class="theme-toggle-text" data-theme-toggle-text data-i18n-en="Dark" data-i18n-ar="داكن">Dark</span>
+      </button>
+      <button class="language-toggle" type="button" aria-label="Change language">عربي</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow" data-i18n-en="Module 4" data-i18n-ar="الوحدة 4">Module 4</p>
+        <h1 data-i18n-en="What To Do If Hacked" data-i18n-ar="ماذا تفعل إذا تم اختراقك">What To Do If Hacked</h1>
+        <p data-i18n-en="When an account feels wrong, move calmly and secure the accounts that control everything else first." data-i18n-ar="عندما تشعر أن الحساب ليس طبيعيا، تصرف بهدوء وابدأ بتأمين الحسابات التي تتحكم بالباقي.">When an account feels wrong, move calmly and secure the accounts that control everything else first.</p>
+      </div>
+    </section>
+
+    <section class="section light" aria-labelledby="hack-signs-title">
+      <div class="section-inner content-flow">
+        <div class="content-block">
+          <p class="eyebrow" data-i18n-en="Notice the change" data-i18n-ar="لاحظ ما تغيّر">Notice the change</p>
+          <h2 id="hack-signs-title" data-i18n-en="Signs you may be hacked" data-i18n-ar="علامات قد تدل على الاختراق">Signs you may be hacked</h2>
+          <p data-i18n-en="One strange event can be a mistake. Two or more deserve immediate attention." data-i18n-ar="قد يكون حدث غريب واحد مجرد خطأ. لكن إشارتين أو أكثر تستحقان التصرف فورا.">One strange event can be a mistake. Two or more deserve immediate attention.</p>
+          <ul class="hack-signs-list">
+            <li>
+              <svg class="hack-sign-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                <rect x="8" y="14" width="16" height="12" rx="2"></rect>
+                <path d="M11 14v-3a5 5 0 0 1 10 0v3"></path>
+                <path d="M16 18v4"></path>
+              </svg>
+              <span data-i18n-en="Your password suddenly stops working." data-i18n-ar="تتوقف كلمة مرورك عن العمل فجأة.">Your password suddenly stops working.</span>
+            </li>
+            <li>
+              <svg class="hack-sign-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                <path d="M6 9h20v12H13l-6 5v-5H6z"></path>
+                <path d="M11 14h10"></path>
+                <path d="M11 18h6"></path>
+              </svg>
+              <span data-i18n-en="Friends receive messages you did not send." data-i18n-ar="يتلقى أصدقاؤك رسائل لم ترسلها.">Friends receive messages you did not send.</span>
+            </li>
+            <li>
+              <svg class="hack-sign-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                <rect x="10" y="5" width="12" height="22" rx="3"></rect>
+                <path d="M14 10h4"></path>
+                <path d="M14 23h4"></path>
+                <path d="M13 15h6v5h-6z"></path>
+              </svg>
+              <span data-i18n-en="Posts, follows, or purchases appear without you." data-i18n-ar="تظهر منشورات أو متابعات أو مشتريات لم تقم بها.">Posts, follows, or purchases appear without you.</span>
+            </li>
+            <li>
+              <svg class="hack-sign-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                <path d="M10 22h12"></path>
+                <path d="M12 22v-7a4 4 0 0 1 8 0v7"></path>
+                <path d="M14 25a2 2 0 0 0 4 0"></path>
+                <path d="M16 7v2"></path>
+              </svg>
+              <span data-i18n-en="You get login or reset alerts you did not request." data-i18n-ar="تصلك تنبيهات دخول أو استرداد لم تطلبها.">You get login or reset alerts you did not request.</span>
+            </li>
+            <li>
+              <svg class="hack-sign-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                <path d="M16 11a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"></path>
+                <path d="M16 5v3"></path>
+                <path d="M16 24v3"></path>
+                <path d="M5 16h3"></path>
+                <path d="M24 16h3"></path>
+                <path d="m8.2 8.2 2.1 2.1"></path>
+                <path d="m21.7 21.7 2.1 2.1"></path>
+                <path d="m23.8 8.2-2.1 2.1"></path>
+                <path d="m10.3 21.7-2.1 2.1"></path>
+              </svg>
+              <span data-i18n-en="Recovery email, phone, or profile details have changed." data-i18n-ar="تغيّر بريد الاسترداد أو الهاتف أو تفاصيل الملف.">Recovery email, phone, or profile details have changed.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark recovery-priority-section" aria-labelledby="recovery-flow-title">
+      <div class="section-inner">
+        <div class="recovery-flow-heading">
+          <p class="eyebrow" data-i18n-en="Do these in order" data-i18n-ar="نفّذها بهذا الترتيب">Do these in order</p>
+          <h2 id="recovery-flow-title" data-i18n-en="Five immediate actions" data-i18n-ar="خمس خطوات فورية">Five immediate actions</h2>
+          <p data-i18n-en="Start at step one even if another account looks more urgent. Email often controls the reset button for everything else." data-i18n-ar="ابدأ بالخطوة الأولى حتى لو بدا حساب آخر أكثر إلحاحا. البريد غالبا يتحكم بزر الاسترداد لبقية الحسابات.">Start at step one even if another account looks more urgent. Email often controls the reset button for everything else.</p>
+        </div>
+
+        <ol class="recovery-flow">
+          <li class="recovery-step"><span class="recovery-step-number">01</span><div><p class="recovery-now" data-i18n-en="First priority" data-i18n-ar="الأولوية الأولى">First priority</p><h3 data-i18n-en="Secure your email first" data-i18n-ar="أمّن بريدك أولا">Secure your email first</h3><p data-i18n-en="Change the email password and remove recovery addresses or phone numbers you do not recognize." data-i18n-ar="غيّر كلمة مرور البريد واحذف عناوين أو أرقام الاسترداد التي لا تعرفها.">Change the email password and remove recovery addresses or phone numbers you do not recognize.</p></div></li>
+          <li class="recovery-step"><span class="recovery-step-number">02</span><div><p class="recovery-now" data-i18n-en="New key" data-i18n-ar="مفتاح جديد">New key</p><h3 data-i18n-en="Change your password" data-i18n-ar="غيّر كلمة المرور">Change your password</h3><p data-i18n-en="Use a brand-new, strong password. If you reused the old one, change those other accounts too." data-i18n-ar="استخدم كلمة مرور جديدة وقوية. إن كررت الكلمة القديمة، غيّرها في الحسابات الأخرى أيضا.">Use a brand-new, strong password. If you reused the old one, change those other accounts too.</p></div></li>
+          <li class="recovery-step"><span class="recovery-step-number">03</span><div><p class="recovery-now" data-i18n-en="Remove access" data-i18n-ar="أزل الوصول">Remove access</p><h3 data-i18n-en="Check connected apps and active sessions" data-i18n-ar="افحص التطبيقات المتصلة والجلسات النشطة">Check connected apps and active sessions</h3><p data-i18n-en="Sign out unfamiliar devices and remove apps you did not connect." data-i18n-ar="سجّل خروج الأجهزة غير المعروفة واحذف التطبيقات التي لم تربطها أنت.">Sign out unfamiliar devices and remove apps you did not connect.</p></div></li>
+          <li class="recovery-step"><span class="recovery-step-number">04</span><div><p class="recovery-now" data-i18n-en="Look backward" data-i18n-ar="راجع ما حدث">Look backward</p><h3 data-i18n-en="Review recent activity" data-i18n-ar="راجع النشاط الأخير">Review recent activity</h3><p data-i18n-en="Check logins, messages, posts, purchases, and settings. Save screenshots of anything suspicious." data-i18n-ar="افحص الدخول والرسائل والمنشورات والمشتريات والإعدادات. احفظ صورا لأي نشاط مشبوه.">Check logins, messages, posts, purchases, and settings. Save screenshots of anything suspicious.</p></div></li>
+          <li class="recovery-step"><span class="recovery-step-number">05</span><div><p class="recovery-now" data-i18n-en="Add a second lock" data-i18n-ar="أضف قفلا ثانيا">Add a second lock</p><h3 data-i18n-en="Enable two-factor authentication" data-i18n-ar="فعّل المصادقة الثنائية">Enable two-factor authentication</h3><p data-i18n-en="Use an authenticator app when available, then store backup codes somewhere safe and offline." data-i18n-ar="استخدم تطبيق مصادقة عندما يتوفر، ثم احفظ رموز النسخ الاحتياطية في مكان آمن وغير متصل.">Use an authenticator app when available, then store backup codes somewhere safe and offline.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section soft" aria-labelledby="contact-support-title">
+      <div class="section-inner content-flow">
+        <div class="content-block">
+          <h2 id="contact-support-title" data-i18n-en="Who to contact" data-i18n-ar="من تتواصل معه">Who to contact</h2>
+          <p data-i18n-en="Use the platform's official recovery page. Do not pay a stranger who promises to recover an account for you." data-i18n-ar="استخدم صفحة الاسترداد الرسمية للمنصة. لا تدفع لشخص غريب يعدك باستعادة الحساب.">Use the platform's official recovery page. Do not pay a stranger who promises to recover an account for you.</p>
+          <div class="support-route-grid">
+            <a class="support-route" href="https://www.instagram.com/hacked/" target="_blank" rel="noreferrer"><strong>Instagram</strong><span data-i18n-en="Hacked account recovery" data-i18n-ar="استرداد الحساب المخترق">Hacked account recovery</span></a>
+            <a class="support-route" href="https://www.facebook.com/hacked" target="_blank" rel="noreferrer"><strong>Facebook</strong><span data-i18n-en="Secure a compromised account" data-i18n-ar="تأمين الحساب المخترق">Secure a compromised account</span></a>
+            <a class="support-route" href="https://support.google.com/accounts/" target="_blank" rel="noreferrer"><strong>Google</strong><span data-i18n-en="Google Account Help" data-i18n-ar="مساعدة حساب Google">Google Account Help</span></a>
+            <a class="support-route" href="https://support.tiktok.com/" target="_blank" rel="noreferrer"><strong>TikTok</strong><span data-i18n-en="Official support center" data-i18n-ar="مركز الدعم الرسمي">Official support center</span></a>
+          </div>
+          <p class="support-escalation" data-i18n-en="If money, card details, school systems, or threats are involved, contact your bank, school, or a trusted adult immediately." data-i18n-ar="إذا شملت المشكلة مالا أو بيانات بطاقة أو أنظمة المدرسة أو تهديدات، تواصل فورا مع البنك أو المدرسة أو شخص بالغ تثق به.">If money, card details, school systems, or threats are involved, contact your bank, school, or a trusted adult immediately.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light" aria-labelledby="after-recovery-title">
+      <div class="section-inner content-flow">
+        <div class="content-block">
+          <p class="eyebrow" data-i18n-en="After access is back" data-i18n-ar="بعد استعادة الدخول">After access is back</p>
+          <h2 id="after-recovery-title" data-i18n-en="Recovery checklist" data-i18n-ar="قائمة ما بعد الاستعادة">Recovery checklist</h2>
+          <ul class="recovery-checklist-grid">
+            <li data-i18n-en="Tell contacts to ignore messages sent by the attacker." data-i18n-ar="أخبر جهات الاتصال بتجاهل رسائل المهاجم.">Tell contacts to ignore messages sent by the attacker.</li>
+            <li data-i18n-en="Delete posts, forwarding rules, or profile changes you did not make." data-i18n-ar="احذف المنشورات أو قواعد التحويل أو تغييرات الملف التي لم تقم بها.">Delete posts, forwarding rules, or profile changes you did not make.</li>
+            <li data-i18n-en="Change every account that reused the compromised password." data-i18n-ar="غيّر كل حساب كرر كلمة المرور المخترقة.">Change every account that reused the compromised password.</li>
+            <li data-i18n-en="Review bank and shopping activity for unfamiliar charges." data-i18n-ar="راجع نشاط البنك والتسوق بحثا عن رسوم غير معروفة.">Review bank and shopping activity for unfamiliar charges.</li>
+            <li data-i18n-en="Check recovery email, phone, backup codes, and security questions." data-i18n-ar="افحص بريد الاسترداد والهاتف والرموز الاحتياطية وأسئلة الأمان.">Check recovery email, phone, backup codes, and security questions.</li>
+            <li data-i18n-en="Write down what happened so you can recognize the pattern next time." data-i18n-ar="دوّن ما حدث حتى تتعرف على النمط في المرة القادمة.">Write down what happened so you can recognize the pattern next time.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" aria-labelledby="email-title">
+      <div class="section-inner">
+        <div class="tool-panel" data-email-quiz>
+          <div class="section-heading">
+            <h2 id="email-title" data-i18n-en="Fake Recovery Email Spotter" data-i18n-ar="اكتشف رسائل الاسترداد المزيفة">Fake Recovery Email Spotter</h2>
+            <p data-i18n-en="Some recovery emails are useful. Others are phishing. Look at sender, wording, and requests." data-i18n-ar="بعض رسائل الاسترداد مفيدة، وبعضها تصيد. راقب المرسل والصياغة والطلبات.">Some recovery emails are useful. Others are phishing. Look at sender, wording, and requests.</p>
+          </div>
+          <article class="email-card">
+            <div class="email-header">
+              <strong><span data-i18n-en="From" data-i18n-ar="من">From</span>: <span data-email-from>security@mail.instagram.com</span></strong>
+              <strong><span data-i18n-en="Subject" data-i18n-ar="الموضوع">Subject</span>: <span data-email-subject>New login from Chrome on Windows</span></strong>
+              <span data-email-count>1/4</span>
+            </div>
+            <p data-email-body>We noticed a new login. If this was not you, open Instagram directly and review your login activity.</p>
+          </article>
+          <div class="choice-row">
+            <button class="choice-button" type="button" data-email-answer="real" data-i18n-en="Real email" data-i18n-ar="رسالة حقيقية">Real email</button>
+            <button class="choice-button" type="button" data-email-answer="fake" data-i18n-en="Phishing" data-i18n-ar="تصيد">Phishing</button>
+            <button class="small-button" type="button" data-next-email data-i18n-en="Next" data-i18n-ar="التالي">Next</button>
+            <button class="small-button" type="button" data-reset-email data-i18n-en="Reset" data-i18n-ar="إعادة">Reset</button>
+          </div>
+          <div class="tool-status" data-email-feedback>Decide whether the email is real or phishing.</div>
+          <span class="tag"><span data-i18n-en="Score" data-i18n-ar="النتيجة">Score</span>: <strong data-email-score>0/4</strong></span>
+          <div class="complete-action">
+            <button class="button" type="button" data-complete-module="module4" data-i18n-en="Mark this module complete" data-i18n-ar="علّم هذه الوحدة كمكتملة">Mark this module complete</button>
+            <span class="complete-note" data-i18n-en="Your progress is saved only in this browser." data-i18n-ar="يتم حفظ تقدمك في هذا المتصفح فقط.">Your progress is saved only in this browser.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p>Amaan / أمان Cybersecurity</p>
+        <span data-i18n-en="Practical cyber safety for everyday decisions." data-i18n-ar="أمان رقمي عملي لقرارات الحياة اليومية.">Practical cyber safety for everyday decisions.</span>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-link-group">
+          <h2 data-i18n-en="Modules" data-i18n-ar="الوحدات">Modules</h2>
+          <a href="module1/index.html" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</a>
+          <a href="module2/index.html" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</a>
+          <a href="module3/index.html" data-i18n-en="Social" data-i18n-ar="التواصل">Social</a>
+          <a aria-current="page" href="module4/index.html" data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</a>
+        </div>
+        <div class="footer-link-group">
+          <h2 data-i18n-en="Site" data-i18n-ar="الموقع">Site</h2>
+          <a href="resources/index.html" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</a>
+          <a href="contact/index.html" data-i18n-en="Contact" data-i18n-ar="تواصل">Contact</a>
+          <a href="module4/index.html#top" data-i18n-en="Back to top" data-i18n-ar="العودة للأعلى">Back to top</a>
+        </div>
+        <button class="small-button install-button" type="button" hidden data-install-app data-i18n-en="Install app" data-i18n-ar="تثبيت التطبيق">Install app</button>
+      </div>
+      <p class="footer-transparency" data-i18n-en="Built with AI assistance as part of a student project. All educational content was reviewed and curated by the creator." data-i18n-ar="بُني هذا الموقع بمساعدة أدوات الذكاء الاصطناعي ضمن مشروع طلابي. راجع صاحب المشروع جميع المواد التعليمية واختارها بعناية.">Built with AI assistance as part of a student project. All educational content was reviewed and curated by the creator.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

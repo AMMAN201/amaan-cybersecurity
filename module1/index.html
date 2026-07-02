@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/amaan-cybersecurity/">
+  <title>Module 1: Digital Privacy | Amaan Cybersecurity</title>
+  <meta name="description" content="Learn what not to share online and why oversharing can be risky.">
+  <meta property="og:title" content="Digital Privacy | Amaan Cybersecurity">
+  <meta property="og:description" content="Spot oversharing and make everyday profiles safer.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-card.svg">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("amaanTheme");
+        let parsed = saved;
+        try { parsed = JSON.parse(saved); } catch (error) {}
+        const systemDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const theme = parsed === "dark" || parsed === "light" ? parsed : systemDark ? "dark" : "light";
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="module1/index.html#main" data-i18n-en="Skip to content" data-i18n-ar="تجاوز إلى المحتوى">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Amaan Cybersecurity home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-title"><span>Amaan / أمان</span><small>Cybersecurity</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" data-i18n-en="Menu" data-i18n-ar="القائمة">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n-en="Home" data-i18n-ar="الرئيسية">Home</a></li>
+        <li><a aria-current="page" href="module1/index.html" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</a></li>
+        <li><a href="module2/index.html" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</a></li>
+        <li><a href="module3/index.html" data-i18n-en="Social" data-i18n-ar="التواصل">Social</a></li>
+        <li><a href="module4/index.html" data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</a></li>
+        <li><a href="resources/index.html" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</a></li>
+        <li><a href="contact/index.html" data-i18n-en="Contact" data-i18n-ar="تواصل">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" data-theme-light-label-en="Light" data-theme-light-label-ar="فاتح" data-theme-dark-label-en="Dark" data-theme-dark-label-ar="داكن" data-theme-light-aria-en="Light mode active. Switch to dark mode" data-theme-light-aria-ar="الوضع الفاتح مفعل. بدّل إلى الوضع الداكن" data-theme-dark-aria-en="Dark mode active. Switch to light mode" data-theme-dark-aria-ar="الوضع الداكن مفعل. بدّل إلى الوضع الفاتح">
+        <span class="theme-toggle-icon" aria-hidden="true"></span>
+        <span class="theme-toggle-text" data-theme-toggle-text data-i18n-en="Dark" data-i18n-ar="داكن">Dark</span>
+      </button>
+      <button class="language-toggle" type="button" aria-label="Change language">عربي</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow" data-i18n-en="Module 1" data-i18n-ar="الوحدة 1">Module 1</p>
+        <h1 data-i18n-en="Digital Privacy & Oversharing" data-i18n-ar="الخصوصية الرقمية والمشاركة الزائدة">Digital Privacy & Oversharing</h1>
+        <p data-i18n-en="Learn which personal details should stay private and how to share online without giving strangers useful clues." data-i18n-ar="تعرف على التفاصيل الشخصية التي يجب أن تبقى خاصة وكيف تشارك عبر الإنترنت دون إعطاء الغرباء أدلة مفيدة.">Learn which personal details should stay private and how to share online without giving strangers useful clues.</p>
+      </div>
+    </section>
+
+    <section class="section light">
+      <div class="section-inner content-flow">
+        <div class="content-block">
+          <h2 data-i18n-en="What not to post" data-i18n-ar="ما الذي لا يجب نشره">What not to post</h2>
+          <div class="grid two-grid risk-card-grid">
+            <article class="info-card risk-info-card">
+              <span class="risk-card-number" aria-hidden="true">01</span>
+              <h3 data-i18n-en="Full birthday" data-i18n-ar="تاريخ الميلاد الكامل">Full birthday</h3>
+              <p data-i18n-en="It can be used to guess your age, answer recovery questions, or confirm your identity." data-i18n-ar="قد يستخدم لتخمين عمرك أو إجابة أسئلة الاسترداد أو تأكيد هويتك.">It can be used to guess your age, answer recovery questions, or confirm your identity.</p>
+            </article>
+            <article class="info-card risk-info-card">
+              <span class="risk-card-number" aria-hidden="true">02</span>
+              <h3 data-i18n-en="Exact location" data-i18n-ar="الموقع الدقيق">Exact location</h3>
+              <p data-i18n-en="Live locations and home addresses can create real-world safety risks." data-i18n-ar="المواقع المباشرة وعنوان المنزل قد تسبب مخاطر في الواقع.">Live locations and home addresses can create real-world safety risks.</p>
+            </article>
+            <article class="info-card risk-info-card">
+              <span class="risk-card-number" aria-hidden="true">03</span>
+              <h3 data-i18n-en="School or workplace" data-i18n-ar="المدرسة أو مكان العمل">School or workplace</h3>
+              <p data-i18n-en="This helps strangers find your routine and the places you visit often." data-i18n-ar="هذا يساعد الغرباء على معرفة روتينك والأماكن التي تزورها كثيرا.">This helps strangers find your routine and the places you visit often.</p>
+            </article>
+            <article class="info-card risk-info-card">
+              <span class="risk-card-number" aria-hidden="true">04</span>
+              <h3 data-i18n-en="Family and financial details" data-i18n-ar="تفاصيل العائلة والمال">Family and financial details</h3>
+              <p data-i18n-en="A mother's maiden name, card number, or phone number can help scammers attack your accounts." data-i18n-ar="اسم عائلة الأم أو رقم البطاقة أو رقم الهاتف قد يساعد المحتالين على مهاجمة حساباتك.">A mother's maiden name, card number, or phone number can help scammers attack your accounts.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="content-block">
+          <h2 data-i18n-en="The right way to share" data-i18n-ar="الطريقة الصحيحة للمشاركة">The right way to share</h2>
+          <ul>
+            <li data-i18n-en="Use privacy settings so only trusted people can see personal posts." data-i18n-ar="استخدم إعدادات الخصوصية حتى يرى المنشورات الشخصية أشخاص موثوقون فقط.">Use privacy settings so only trusted people can see personal posts.</li>
+            <li data-i18n-en="Be vague: say you are out with friends, not your exact cafe or street." data-i18n-ar="كن عاما: قل إنك مع الأصدقاء، وليس اسم المقهى أو الشارع بالتحديد.">Be vague: say you are out with friends, not your exact cafe or street.</li>
+            <li data-i18n-en="Ask yourself: could a stranger misuse this detail?" data-i18n-ar="اسأل نفسك: هل يستطيع غريب إساءة استخدام هذه المعلومة؟">Ask yourself: could a stranger misuse this detail?</li>
+            <li data-i18n-en="Review your public profile every few months and remove old risky details." data-i18n-ar="راجع ملفك العام كل بضعة أشهر واحذف التفاصيل القديمة الخطرة.">Review your public profile every few months and remove old risky details.</li>
+          </ul>
+        </div>
+
+        <div class="content-block">
+          <h2 data-i18n-en="Case study: Sara's account" data-i18n-ar="قصة قصيرة: حساب سارة">Case study: Sara's account</h2>
+          <div class="callout">
+            <p data-i18n-en="Sara is 16. Her public Instagram bio showed her birthday, school name, city, and phone number. A scammer used those clues to guess answers to recovery questions, reset her password, and send messages to her friends. Sara could have prevented this by making the account private, removing personal details, using a stronger password, and turning on two-factor authentication." data-i18n-ar="سارة عمرها 16 عاما. كان حسابها العام على Instagram يعرض تاريخ ميلادها واسم مدرستها ومدينتها ورقم هاتفها. استخدم محتال هذه الأدلة لتخمين إجابات أسئلة الاسترداد، ثم غير كلمة المرور وأرسل رسائل لأصدقائها. كان بإمكان سارة تجنب ذلك بجعل الحساب خاصا، وحذف التفاصيل الشخصية، واستخدام كلمة مرور أقوى، وتفعيل المصادقة الثنائية.">Sara is 16. Her public Instagram bio showed her birthday, school name, city, and phone number. A scammer used those clues to guess answers to recovery questions, reset her password, and send messages to her friends. Sara could have prevented this by making the account private, removing personal details, using a stronger password, and turning on two-factor authentication.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" aria-labelledby="tool-title">
+      <div class="section-inner">
+        <div class="tool-panel" data-profile-tool>
+          <div class="section-heading">
+            <h2 id="tool-title" data-i18n-en="Fake Profile Spotter" data-i18n-ar="اكتشف المعلومات الخطرة في الملف">Fake Profile Spotter</h2>
+            <p data-i18n-en="Find the risky public details in this sample profile." data-i18n-ar="ابحث عن التفاصيل العامة الخطرة في هذا الملف التجريبي.">Find the risky public details in this sample profile.</p>
+          </div>
+          <article class="profile-card">
+            <div class="profile-cover"></div>
+            <div class="profile-body">
+              <div class="avatar-row">
+                <div class="avatar" aria-hidden="true">S</div>
+                <div>
+                  <h3 data-i18n-en="Sara K." data-i18n-ar="سارة ك.">Sara K.</h3>
+                  <p>@sara.daily.life</p>
+                </div>
+              </div>
+              <div class="profile-lines">
+                <button class="risk-item" type="button" data-risk="birthday" data-i18n-en="Birthday: 18 March 2010" data-i18n-ar="تاريخ الميلاد: 18 مارس 2010">Birthday: 18 March 2010</button>
+                <button class="risk-item" type="button" data-risk="school" data-i18n-en="Student at Al Noor High School" data-i18n-ar="طالبة في مدرسة النور الثانوية">Student at Al Noor High School</button>
+                <button class="risk-item" type="button" data-risk="location" data-i18n-en="Live now: City Center Mall" data-i18n-ar="موجودة الآن: سيتي سنتر مول">Live now: City Center Mall</button>
+                <button class="risk-item" type="button" data-risk="phone" data-i18n-en="Call me: 059-000-1122" data-i18n-ar="اتصل بي: 059-000-1122">Call me: 059-000-1122</button>
+                <button class="risk-item" type="button" data-risk="family" data-i18n-en="Mom's family name: Haddad" data-i18n-ar="اسم عائلة أمي: حداد">Mom's family name: Haddad</button>
+              </div>
+            </div>
+          </article>
+          <div class="tool-status" data-profile-status>Select the information that should not be public.</div>
+          <div class="choice-row">
+            <span class="score-card"><span data-i18n-en="Score" data-i18n-ar="النتيجة">Score</span><strong data-profile-score>0/5</strong></span>
+            <button class="small-button" type="button" data-reset-profile data-i18n-en="Reset" data-i18n-ar="إعادة">Reset</button>
+          </div>
+          <div class="complete-action">
+            <button class="button" type="button" data-complete-module="module1" data-i18n-en="Mark this module complete" data-i18n-ar="علّم هذه الوحدة كمكتملة">Mark this module complete</button>
+            <span class="complete-note" data-i18n-en="Your progress is saved only in this browser." data-i18n-ar="يتم حفظ تقدمك في هذا المتصفح فقط.">Your progress is saved only in this browser.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p>Amaan / أمان Cybersecurity</p>
+        <span data-i18n-en="Practical cyber safety for everyday decisions." data-i18n-ar="أمان رقمي عملي لقرارات الحياة اليومية.">Practical cyber safety for everyday decisions.</span>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-link-group">
+          <h2 data-i18n-en="Modules" data-i18n-ar="الوحدات">Modules</h2>
+          <a aria-current="page" href="module1/index.html" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</a>
+          <a href="module2/index.html" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</a>
+          <a href="module3/index.html" data-i18n-en="Social" data-i18n-ar="التواصل">Social</a>
+          <a href="module4/index.html" data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</a>
+        </div>
+        <div class="footer-link-group">
+          <h2 data-i18n-en="Site" data-i18n-ar="الموقع">Site</h2>
+          <a href="resources/index.html" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</a>
+          <a href="contact/index.html" data-i18n-en="Contact" data-i18n-ar="تواصل">Contact</a>
+          <a href="module1/index.html#top" data-i18n-en="Back to top" data-i18n-ar="العودة للأعلى">Back to top</a>
+        </div>
+        <button class="small-button install-button" type="button" hidden data-install-app data-i18n-en="Install app" data-i18n-ar="تثبيت التطبيق">Install app</button>
+      </div>
+      <p class="footer-transparency" data-i18n-en="Built with AI assistance as part of a student project. All educational content was reviewed and curated by the creator." data-i18n-ar="بُني هذا الموقع بمساعدة أدوات الذكاء الاصطناعي ضمن مشروع طلابي. راجع صاحب المشروع جميع المواد التعليمية واختارها بعناية.">Built with AI assistance as part of a student project. All educational content was reviewed and curated by the creator.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Amaan app icon</title>
+  <desc id="desc">Copper Amaan brand mark on a deep teal field.</desc>
+  <rect width="512" height="512" fill="#1b2420"/>
+  <rect x="58" y="58" width="396" height="396" fill="#fff8ea" stroke="#d1843d" stroke-width="22"/>
+  <path d="M256 108 363 398h-61l-19-61h-55l-20 61h-59L256 108Zm-16 174h34l-17-53-17 53Z" fill="#0f4a43"/>
+  <path d="M128 418h256" stroke="#d1843d" stroke-width="22" stroke-linecap="square"/>
+</svg>

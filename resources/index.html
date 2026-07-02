@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/amaan-cybersecurity/">
+  <title>Resources | Amaan Cybersecurity</title>
+  <meta name="description" content="Download practical cybersecurity guides, complete a security checklist, and unlock a certificate.">
+  <meta property="og:title" content="Resources | Amaan Cybersecurity">
+  <meta property="og:description" content="Download practical field guides, track safer habits, and earn a completion certificate.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-card.svg">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("amaanTheme");
+        let parsed = saved;
+        try { parsed = JSON.parse(saved); } catch (error) {}
+        const systemDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const theme = parsed === "dark" || parsed === "light" ? parsed : systemDark ? "dark" : "light";
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top" class="resources-page">
+  <a class="skip-link" href="resources/index.html#main" data-i18n-en="Skip to content" data-i18n-ar="تجاوز إلى المحتوى">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Amaan Cybersecurity home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-title"><span>Amaan / أمان</span><small>Cybersecurity</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" data-i18n-en="Menu" data-i18n-ar="القائمة">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n-en="Home" data-i18n-ar="الرئيسية">Home</a></li>
+        <li><a href="module1/index.html" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</a></li>
+        <li><a href="module2/index.html" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</a></li>
+        <li><a href="module3/index.html" data-i18n-en="Social" data-i18n-ar="التواصل">Social</a></li>
+        <li><a href="module4/index.html" data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</a></li>
+        <li><a aria-current="page" href="resources/index.html" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</a></li>
+        <li><a href="contact/index.html" data-i18n-en="Contact" data-i18n-ar="تواصل">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" data-theme-light-label-en="Light" data-theme-light-label-ar="فاتح" data-theme-dark-label-en="Dark" data-theme-dark-label-ar="داكن" data-theme-light-aria-en="Light mode active. Switch to dark mode" data-theme-light-aria-ar="الوضع الفاتح مفعل. بدّل إلى الوضع الداكن" data-theme-dark-aria-en="Dark mode active. Switch to light mode" data-theme-dark-aria-ar="الوضع الداكن مفعل. بدّل إلى الوضع الفاتح">
+        <span class="theme-toggle-icon" aria-hidden="true"></span>
+        <span class="theme-toggle-text" data-theme-toggle-text data-i18n-en="Dark" data-i18n-ar="داكن">Dark</span>
+      </button>
+      <button class="language-toggle" type="button" aria-label="Change language">عربي</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</p>
+        <h1 data-i18n-en="Guides, checklists, and certificate" data-i18n-ar="أدلة وقوائم وشهادة">Guides, checklists, and certificate</h1>
+        <p data-i18n-en="Use these materials to review the lessons, track safer habits, and print your completion certificate after finishing all modules." data-i18n-ar="استخدم هذه المواد لمراجعة الدروس وتتبع العادات الآمنة وطباعة شهادة الإكمال بعد إنهاء كل الوحدات.">Use these materials to review the lessons, track safer habits, and print your completion certificate after finishing all modules.</p>
+      </div>
+    </section>
+
+    <section class="section dark" aria-labelledby="progress-title">
+      <div class="section-inner">
+        <div class="progress-panel">
+          <div class="progress-top">
+            <div>
+              <h2 id="progress-title" data-i18n-en="Your progress" data-i18n-ar="تقدمك">Your progress</h2>
+              <p data-progress-summary aria-live="polite">0/4 modules complete</p>
+            </div>
+            <div class="progress-actions">
+              <button class="ghost-button caution-button" type="button" data-reset-progress aria-expanded="false" aria-controls="reset-confirmation" data-i18n-en="Reset progress" data-i18n-ar="إعادة ضبط التقدم">Reset progress</button>
+              <a class="secondary-button" href="index.html" data-i18n-en="Back Home" data-i18n-ar="العودة للرئيسية">Back Home</a>
+            </div>
+          </div>
+          <div class="progress-bar" aria-hidden="true"><div class="progress-fill" data-progress-fill></div></div>
+          <div class="progress-list" aria-label="Module completion">
+            <span class="progress-pill" data-progress-pill="module1" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</span>
+            <span class="progress-pill" data-progress-pill="module2" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</span>
+            <span class="progress-pill" data-progress-pill="module3" data-i18n-en="Social" data-i18n-ar="التواصل">Social</span>
+            <span class="progress-pill" data-progress-pill="module4" data-i18n-en="Recovery" data-i18n-ar="الاستعادة">Recovery</span>
+          </div>
+          <div class="reset-confirmation" id="reset-confirmation" data-reset-confirmation role="alert" aria-labelledby="reset-confirmation-copy" hidden>
+            <p id="reset-confirmation-copy" data-i18n-en="Are you sure? This clears every completed module, checklist item, and your certificate unlock." data-i18n-ar="هل أنت متأكد؟ سيؤدي هذا إلى مسح كل الوحدات المكتملة وعناصر القائمة وفتح الشهادة.">Are you sure? This clears every completed module, checklist item, and your certificate unlock.</p>
+            <div class="reset-confirmation-actions">
+              <button class="small-button caution-button" type="button" data-confirm-reset data-i18n-en="Yes, reset" data-i18n-ar="نعم، أعد الضبط">Yes, reset</button>
+              <button class="small-button" type="button" data-cancel-reset data-i18n-en="Cancel" data-i18n-ar="إلغاء">Cancel</button>
+            </div>
+          </div>
+          <p class="reset-status" data-reset-status aria-live="polite" hidden data-i18n-en="Progress reset. You are starting fresh." data-i18n-ar="تمت إعادة ضبط التقدم. تبدأ الآن من جديد.">Progress reset. You are starting fresh.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light" aria-labelledby="downloads-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <h2 id="downloads-title" data-i18n-en="Downloadable guides" data-i18n-ar="الأدلة القابلة للتنزيل">Downloadable guides</h2>
+          <p data-i18n-en="Four short field guides, ready to keep or print." data-i18n-ar="أربعة أدلة ميدانية قصيرة، جاهزة للحفظ أو الطباعة.">Four short field guides, ready to keep or print.</p>
+        </div>
+        <div class="guide-download-list">
+          <article class="guide-download">
+            <span class="guide-number" aria-hidden="true">01</span>
+            <div class="guide-copy">
+              <p class="eyebrow" data-i18n-en="Module 1 field guide" data-i18n-ar="الدليل الميداني للوحدة 1">Module 1 field guide</p>
+              <h3 data-i18n-en="Privacy Guide" data-i18n-ar="دليل الخصوصية">Privacy Guide</h3>
+              <p data-i18n-en="What to take off a public profile, what can stay, and the pause that prevents oversharing." data-i18n-ar="ما الذي تحذفه من ملفك العام، وما الذي يمكن أن يبقى، واللحظة التي تمنع المشاركة الزائدة.">What to take off a public profile, what can stay, and the pause that prevents oversharing.</p>
+            </div>
+            <a class="ghost-button" href="assets/guides/privacy-field-guide.pdf" download data-i18n-en="Download PDF" data-i18n-ar="تنزيل PDF">Download PDF</a>
+          </article>
+          <article class="guide-download">
+            <span class="guide-number" aria-hidden="true">02</span>
+            <div class="guide-copy">
+              <p class="eyebrow" data-i18n-en="Module 2 field guide" data-i18n-ar="الدليل الميداني للوحدة 2">Module 2 field guide</p>
+              <h3 data-i18n-en="Password Guide" data-i18n-ar="دليل كلمات المرور">Password Guide</h3>
+              <p data-i18n-en="A quick recipe for long, unique passwords, plus password managers and two-factor authentication." data-i18n-ar="وصفة سريعة لكلمات مرور طويلة ومختلفة، مع مديري كلمات المرور والمصادقة الثنائية.">A quick recipe for long, unique passwords, plus password managers and two-factor authentication.</p>
+            </div>
+            <a class="ghost-button" href="assets/guides/password-field-guide.pdf" download data-i18n-en="Download PDF" data-i18n-ar="تنزيل PDF">Download PDF</a>
+          </article>
+          <article class="guide-download">
+            <span class="guide-number" aria-hidden="true">03</span>
+            <div class="guide-copy">
+              <p class="eyebrow" data-i18n-en="Module 3 field guide" data-i18n-ar="الدليل الميداني للوحدة 3">Module 3 field guide</p>
+              <h3 data-i18n-en="Social Safety Guide" data-i18n-ar="دليل أمان التواصل">Social Safety Guide</h3>
+              <p data-i18n-en="Fake-account clues, scam-message patterns, and the privacy settings worth checking today." data-i18n-ar="دلائل الحسابات المزيفة، وأنماط رسائل الاحتيال، وإعدادات الخصوصية التي تستحق المراجعة اليوم.">Fake-account clues, scam-message patterns, and the privacy settings worth checking today.</p>
+            </div>
+            <a class="ghost-button" href="assets/guides/social-safety-field-guide.pdf" download data-i18n-en="Download PDF" data-i18n-ar="تنزيل PDF">Download PDF</a>
+          </article>
+          <article class="guide-download">
+            <span class="guide-number" aria-hidden="true">04</span>
+            <div class="guide-copy">
+              <p class="eyebrow" data-i18n-en="Module 4 field guide" data-i18n-ar="الدليل الميداني للوحدة 4">Module 4 field guide</p>
+              <h3 data-i18n-en="Recovery Guide" data-i18n-ar="دليل الاستعادة">Recovery Guide</h3>
+              <p data-i18n-en="The five recovery steps in order, ready to use when an account problem feels urgent." data-i18n-ar="خطوات الاسترداد الخمس بالترتيب، جاهزة عندما تبدو مشكلة الحساب عاجلة.">The five recovery steps in order, ready to use when an account problem feels urgent.</p>
+            </div>
+            <a class="ghost-button" href="assets/guides/recovery-field-guide.pdf" download data-i18n-en="Download PDF" data-i18n-ar="تنزيل PDF">Download PDF</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft" aria-labelledby="checklist-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <h2 id="checklist-title" data-i18n-en="Security checklist" data-i18n-ar="قائمة الأمان">Security checklist</h2>
+          <p data-i18n-en="Tick off the safety steps you have completed. The list is saved only in this browser." data-i18n-ar="حدد خطوات الأمان التي أكملتها. يتم حفظ القائمة في هذا المتصفح فقط.">Tick off the safety steps you have completed. The list is saved only in this browser.</p>
+        </div>
+        <div class="checklist-box">
+          <ul class="checklist">
+            <li><label><input type="checkbox" data-check-item="private-profile"> <span data-i18n-en="My social profiles do not show my exact location, school, phone number, or full birthday." data-i18n-ar="حساباتي لا تعرض موقعي الدقيق أو مدرستي أو رقم هاتفي أو تاريخ ميلادي الكامل.">My social profiles do not show my exact location, school, phone number, or full birthday.</span></label></li>
+            <li><label><input type="checkbox" data-check-item="unique-email"> <span data-i18n-en="My email account has a unique strong password." data-i18n-ar="حساب بريدي لديه كلمة مرور قوية ومختلفة.">My email account has a unique strong password.</span></label></li>
+            <li><label><input type="checkbox" data-check-item="password-manager"> <span data-i18n-en="I use or plan to use a password manager." data-i18n-ar="أستخدم أو أخطط لاستخدام مدير كلمات مرور.">I use or plan to use a password manager.</span></label></li>
+            <li><label><input type="checkbox" data-check-item="privacy-settings"> <span data-i18n-en="I reviewed privacy settings on my main social apps." data-i18n-ar="راجعت إعدادات الخصوصية في تطبيقات التواصل الأساسية.">I reviewed privacy settings on my main social apps.</span></label></li>
+            <li><label><input type="checkbox" data-check-item="two-factor"> <span data-i18n-en="I enabled two-factor authentication on important accounts." data-i18n-ar="فعّلت المصادقة الثنائية للحسابات المهمة.">I enabled two-factor authentication on important accounts.</span></label></li>
+            <li><label><input type="checkbox" data-check-item="recovery-plan"> <span data-i18n-en="I know what to do first if an account is hacked." data-i18n-ar="أعرف ما يجب فعله أولا إذا تم اختراق حساب.">I know what to do first if an account is hacked.</span></label></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light certificate-section" aria-labelledby="certificate-title">
+      <div class="section-inner">
+        <div class="certificate-frame">
+          <article class="certificate locked" data-certificate>
+            <span class="certificate-corner corner-tl" aria-hidden="true"></span>
+            <span class="certificate-corner corner-tr" aria-hidden="true"></span>
+            <span class="certificate-corner corner-bl" aria-hidden="true"></span>
+            <span class="certificate-corner corner-br" aria-hidden="true"></span>
+
+            <div class="certificate-topline">
+              <p class="certificate-brand">Amaan / أمان <span>Cybersecurity</span></p>
+              <div class="certificate-seal" aria-hidden="true">
+                <strong>A</strong>
+                <small data-i18n-en="Verified" data-i18n-ar="معتمدة">Verified</small>
+              </div>
+            </div>
+
+            <div class="certificate-copy">
+              <p class="certificate-kicker" data-i18n-en="Amaan Learning Award" data-i18n-ar="جائزة أمان للتعلم">Amaan Learning Award</p>
+              <h2 id="certificate-title" data-i18n-en="Certificate of Completion" data-i18n-ar="شهادة إكمال">Certificate of Completion</h2>
+              <p class="certificate-intro" data-i18n-en="This certificate is proudly presented to" data-i18n-ar="تُمنح هذه الشهادة بكل فخر إلى">This certificate is proudly presented to</p>
+              <p class="certificate-name" data-certificate-name-output>Your Name</p>
+              <p class="certificate-statement">
+                <span data-i18n-en="for completing all four Amaan Cybersecurity modules and demonstrating practical knowledge of safer online habits." data-i18n-ar="لإكمال وحدات أمان للأمن السيبراني الأربع وإظهار معرفة عملية بعادات أكثر أمانا على الإنترنت.">for completing all four Amaan Cybersecurity modules and demonstrating practical knowledge of safer online habits.</span>
+              </p>
+            </div>
+
+            <div class="certificate-details">
+              <div class="certificate-date-block">
+                <span data-i18n-en="Completed on" data-i18n-ar="تاريخ الإكمال">Completed on</span>
+                <strong data-certificate-date>Pending completion</strong>
+              </div>
+              <div class="certificate-signature">
+                <span class="signature-mark">Amaan / أمان</span>
+                <small data-i18n-en="Cybersecurity Education" data-i18n-ar="التعليم في الأمن السيبراني">Cybersecurity Education</small>
+              </div>
+            </div>
+          </article>
+
+          <div class="certificate-controls">
+            <label class="certificate-name-field" for="certificate-name">
+              <span data-i18n-en="Name on certificate" data-i18n-ar="الاسم على الشهادة">Name on certificate</span>
+              <input id="certificate-name" type="text" maxlength="60" autocomplete="name" data-certificate-name data-placeholder-en="Enter the learner's name" data-placeholder-ar="أدخل اسم المتعلم" placeholder="Enter the learner's name">
+              <small data-i18n-en="Your name stays in this page and is not sent anywhere." data-i18n-ar="يبقى اسمك في هذه الصفحة ولا يتم إرساله إلى أي مكان.">Your name stays in this page and is not sent anywhere.</small>
+            </label>
+            <div class="certificate-actions">
+              <p data-certificate-status aria-live="polite">Finish all 4 modules to unlock your certificate.</p>
+              <button class="button" type="button" data-print-certificate disabled>Print certificate</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" aria-labelledby="help-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <h2 id="help-title" data-i18n-en="Helpful support links" data-i18n-ar="روابط دعم مفيدة">Helpful support links</h2>
+          <p data-i18n-en="Use official help pages when you need account recovery or safety support." data-i18n-ar="استخدم صفحات المساعدة الرسمية عند الحاجة إلى استرداد الحساب أو دعم الأمان.">Use official help pages when you need account recovery or safety support.</p>
+        </div>
+        <div class="grid three-grid">
+          <a class="resource-card" href="https://help.instagram.com/" target="_blank" rel="noreferrer">
+            <h3>Instagram Help</h3>
+            <p data-i18n-en="Account privacy, reporting, and recovery help." data-i18n-ar="مساعدة الخصوصية والتبليغ واسترداد الحساب.">Account privacy, reporting, and recovery help.</p>
+          </a>
+          <a class="resource-card" href="https://support.google.com/accounts/" target="_blank" rel="noreferrer">
+            <h3>Google Account Help</h3>
+            <p data-i18n-en="Security alerts, recovery settings, and account protection." data-i18n-ar="تنبيهات الأمان وإعدادات الاسترداد وحماية الحساب.">Security alerts, recovery settings, and account protection.</p>
+          </a>
+          <a class="resource-card" href="https://www.facebook.com/help/" target="_blank" rel="noreferrer">
+            <h3>Facebook Help</h3>
+            <p data-i18n-en="Reporting hacked accounts, scams, and impersonation." data-i18n-ar="الإبلاغ عن الحسابات المخترقة والاحتيال وانتحال الشخصية.">Reporting hacked accounts, scams, and impersonation.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p>Amaan / أمان Cybersecurity</p>
+        <span data-i18n-en="Practical cyber safety for everyday decisions." data-i18n-ar="أمان رقمي عملي لقرارات الحياة اليومية.">Practical cyber safety for everyday decisions.</span>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-link-group">
+          <h2 data-i18n-en="Modules" data-i18n-ar="الوحدات">Modules</h2>
+          <a href="module1/index.html" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</a>
+          <a href="module2/index.html" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</a>
+          <a href="module3/index.html" data-i18n-en="Social" data-i18n-ar="التواصل">Social</a>
+          <a href="module4/index.html" data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</a>
+        </div>
+        <div class="footer-link-group">
+          <h2 data-i18n-en="Site" data-i18n-ar="الموقع">Site</h2>
+          <a aria-current="page" href="resources/index.html" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</a>
+          <a href="contact/index.html" data-i18n-en="Contact" data-i18n-ar="تواصل">Contact</a>
+          <a href="resources/index.html#top" data-i18n-en="Back to top" data-i18n-ar="العودة للأعلى">Back to top</a>
+        </div>
+        <button class="small-button install-button" type="button" hidden data-install-app data-i18n-en="Install app" data-i18n-ar="تثبيت التطبيق">Install app</button>
+      </div>
+      <p class="footer-transparency" data-i18n-en="Built with AI assistance as part of a student project. All educational content was reviewed and curated by the creator." data-i18n-ar="بُني هذا الموقع بمساعدة أدوات الذكاء الاصطناعي ضمن مشروع طلابي. راجع صاحب المشروع جميع المواد التعليمية واختارها بعناية.">Built with AI assistance as part of a student project. All educational content was reviewed and curated by the creator.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

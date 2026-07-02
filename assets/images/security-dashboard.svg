@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="title desc">
+  <title id="title">Cybersecurity learning dashboard</title>
+  <desc id="desc">A shield, phone, and security cards representing online safety lessons.</desc>
+  <defs>
+    <linearGradient id="screen" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#12324d"/>
+      <stop offset="1" stop-color="#0a1b2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#39d5ff"/>
+      <stop offset="1" stop-color="#53e0a4"/>
+    </linearGradient>
+  </defs>
+  <rect x="78" y="74" width="564" height="390" rx="18" fill="#0b1f34" stroke="#2a526e" stroke-width="3"/>
+  <rect x="108" y="112" width="504" height="72" rx="10" fill="#102b42"/>
+  <circle cx="138" cy="148" r="12" fill="#ff6b6b"/>
+  <circle cx="174" cy="148" r="12" fill="#ffd166"/>
+  <circle cx="210" cy="148" r="12" fill="#53e0a4"/>
+  <rect x="108" y="210" width="210" height="188" rx="14" fill="url(#screen)" stroke="#2a526e" stroke-width="2"/>
+  <rect x="350" y="210" width="262" height="82" rx="14" fill="#102b42" stroke="#2a526e" stroke-width="2"/>
+  <rect x="350" y="316" width="262" height="82" rx="14" fill="#102b42" stroke="#2a526e" stroke-width="2"/>
+  <path d="M213 246l72 26v51c0 48-35 76-72 88-37-12-72-40-72-88v-51l72-26z" fill="url(#accent)"/>
+  <path d="M190 326l18 18 39-48" fill="none" stroke="#061925" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="382" y="240" width="148" height="12" rx="6" fill="#39d5ff"/>
+  <rect x="382" y="265" width="104" height="10" rx="5" fill="#7a91a8"/>
+  <rect x="382" y="346" width="156" height="12" rx="6" fill="#53e0a4"/>
+  <rect x="382" y="371" width="118" height="10" rx="5" fill="#7a91a8"/>
+  <rect x="480" y="74" width="108" height="202" rx="24" fill="#f7fbff" stroke="#39d5ff" stroke-width="4"/>
+  <rect x="496" y="106" width="76" height="128" rx="10" fill="#102338"/>
+  <circle cx="534" cy="252" r="9" fill="#102338"/>
+  <path d="M520 169l11 11 25-31" fill="none" stroke="#53e0a4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M96 486h528" stroke="#2a526e" stroke-width="4" stroke-linecap="round"/>
+</svg>

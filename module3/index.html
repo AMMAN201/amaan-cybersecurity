@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/amaan-cybersecurity/">
+  <title>Module 3: Social Media Safety | Amaan Cybersecurity</title>
+  <meta name="description" content="Learn how to spot fake accounts, avoid scams, and use privacy settings.">
+  <meta property="og:title" content="Social Media Safety | Amaan Cybersecurity">
+  <meta property="og:description" content="Recognize fake accounts, scam messages, and safer social settings.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-card.svg">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("amaanTheme");
+        let parsed = saved;
+        try { parsed = JSON.parse(saved); } catch (error) {}
+        const systemDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const theme = parsed === "dark" || parsed === "light" ? parsed : systemDark ? "dark" : "light";
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="module3/index.html#main" data-i18n-en="Skip to content" data-i18n-ar="تجاوز إلى المحتوى">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Amaan Cybersecurity home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-title"><span>Amaan / أمان</span><small>Cybersecurity</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" data-i18n-en="Menu" data-i18n-ar="القائمة">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n-en="Home" data-i18n-ar="الرئيسية">Home</a></li>
+        <li><a href="module1/index.html" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</a></li>
+        <li><a href="module2/index.html" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</a></li>
+        <li><a aria-current="page" href="module3/index.html" data-i18n-en="Social" data-i18n-ar="التواصل">Social</a></li>
+        <li><a href="module4/index.html" data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</a></li>
+        <li><a href="resources/index.html" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</a></li>
+        <li><a href="contact/index.html" data-i18n-en="Contact" data-i18n-ar="تواصل">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" data-theme-light-label-en="Light" data-theme-light-label-ar="فاتح" data-theme-dark-label-en="Dark" data-theme-dark-label-ar="داكن" data-theme-light-aria-en="Light mode active. Switch to dark mode" data-theme-light-aria-ar="الوضع الفاتح مفعل. بدّل إلى الوضع الداكن" data-theme-dark-aria-en="Dark mode active. Switch to light mode" data-theme-dark-aria-ar="الوضع الداكن مفعل. بدّل إلى الوضع الفاتح">
+        <span class="theme-toggle-icon" aria-hidden="true"></span>
+        <span class="theme-toggle-text" data-theme-toggle-text data-i18n-en="Dark" data-i18n-ar="داكن">Dark</span>
+      </button>
+      <button class="language-toggle" type="button" aria-label="Change language">عربي</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero social-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow" data-i18n-en="Module 3" data-i18n-ar="الوحدة 3">Module 3</p>
+        <h1 data-i18n-en="Social Media Safety" data-i18n-ar="أمان التواصل الاجتماعي">Social Media Safety</h1>
+        <p data-i18n-en="Learn how to spot fake accounts, avoid phishing messages, and keep strangers away from private information." data-i18n-ar="تعلم كيف تكتشف الحسابات المزيفة وتتجنب رسائل التصيد وتمنع الغرباء من الوصول إلى معلوماتك الخاصة.">Learn how to spot fake accounts, avoid phishing messages, and keep strangers away from private information.</p>
+      </div>
+    </section>
+
+    <section class="section light" aria-labelledby="fake-flags-title">
+      <div class="section-inner content-flow">
+        <div class="content-block">
+          <p class="eyebrow" data-i18n-en="Read the pattern, not the profile picture" data-i18n-ar="اقرأ النمط، لا صورة الحساب">Read the pattern, not the profile picture</p>
+          <h2 id="fake-flags-title" data-i18n-en="Five fake-account red flags" data-i18n-ar="خمس إشارات للحساب المزيف">Five fake-account red flags</h2>
+          <p data-i18n-en="One clue is not always proof. Several clues together are a reason to slow down, verify elsewhere, and avoid sharing anything private." data-i18n-ar="إشارة واحدة ليست دليلا دائما. لكن اجتماع عدة إشارات سبب كاف للتوقف والتحقق من مكان آخر وعدم مشاركة أي شيء خاص.">One clue is not always proof. Several clues together are a reason to slow down, verify elsewhere, and avoid sharing anything private.</p>
+          <ol class="red-flag-list">
+            <li><b>01</b><strong data-i18n-en="Brand-new account" data-i18n-ar="حساب جديد جدا">Brand-new account</strong><span data-i18n-en="Few posts, no history, and no real conversations." data-i18n-ar="منشورات قليلة ولا تاريخ ولا محادثات حقيقية.">Few posts, no history, and no real conversations.</span></li>
+            <li><b>02</b><strong data-i18n-en="Stock or copied photo" data-i18n-ar="صورة جاهزة أو منسوخة">Stock or copied photo</strong><span data-i18n-en="The image looks polished but the rest of the identity feels empty." data-i18n-ar="الصورة متقنة لكن بقية الهوية فارغة.">The image looks polished but the rest of the identity feels empty.</span></li>
+            <li><b>03</b><strong data-i18n-en="Gets personal fast" data-i18n-ar="يتقرب بسرعة">Gets personal fast</strong><span data-i18n-en="Asks for your phone, school, codes, or private photos immediately." data-i18n-ar="يطلب هاتفك أو مدرستك أو الرموز أو صورا خاصة فورا.">Asks for your phone, school, codes, or private photos immediately.</span></li>
+            <li><b>04</b><strong data-i18n-en="Too-good deal" data-i18n-ar="عرض أجمل من الواقع">Too-good deal</strong><span data-i18n-en="A prize, job, phone, or discount appears without a believable reason." data-i18n-ar="تظهر جائزة أو وظيفة أو هاتف أو خصم بلا سبب مقنع.">A prize, job, phone, or discount appears without a believable reason.</span></li>
+            <li><b>05</b><strong data-i18n-en="Language does not fit" data-i18n-ar="لغة لا تناسب الجهة">Language does not fit</strong><span data-i18n-en="Odd grammar, copied phrases, or a tone that does not match the claimed person." data-i18n-ar="أخطاء غريبة أو عبارات منسوخة أو نبرة لا تشبه الشخص المزعوم.">Odd grammar, copied phrases, or a tone that does not match the claimed person.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" aria-labelledby="quiz-title">
+      <div class="section-inner">
+        <div class="tool-panel fake-account-panel" data-account-quiz>
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n-en="Interactive profile desk" data-i18n-ar="مكتب فحص الحسابات">Interactive profile desk</p>
+            <h2 id="quiz-title" data-i18n-en="Spot the fake accounts" data-i18n-ar="اكتشف الحسابات المزيفة">Spot the fake accounts</h2>
+            <p data-i18n-en="Inspect all five profiles. Decide Real or Fake on each card; the clue appears as soon as you answer." data-i18n-ar="افحص الحسابات الخمسة. اختر حقيقي أو مزيف في كل بطاقة؛ سيظهر الدليل فور الإجابة.">Inspect all five profiles. Decide Real or Fake on each card; the clue appears as soon as you answer.</p>
+          </div>
+
+          <div class="fake-account-grid">
+            <article class="fake-profile-card" data-account-profile data-answer="real" data-explanation-en="Likely real: several years of consistent art posts and normal conversations with classmates." data-explanation-ar="غالبا حقيقي: سنوات من منشورات فنية متناسقة ومحادثات طبيعية مع زملاء الدراسة.">
+              <div class="fake-profile-head"><span class="profile-monogram" aria-hidden="true">LM</span><div><h3>Lina M.</h3><p>@lina.school.art</p></div><span class="account-age" data-i18n-en="Since 2021" data-i18n-ar="منذ 2021">Since 2021</span></div>
+              <p data-i18n-en="Art club photos, sketchbook updates, and comments from classmates." data-i18n-ar="صور نادي الفن وتحديثات دفتر الرسم وتعليقات من زملاء الدراسة.">Art club photos, sketchbook updates, and comments from classmates.</p>
+              <div class="profile-signal-row"><span data-i18n-en="148 posts" data-i18n-ar="148 منشورا">148 posts</span><span data-i18n-en="shared contacts" data-i18n-ar="معارف مشتركون">shared contacts</span></div>
+              <div class="choice-row"><button class="choice-button" type="button" data-account-answer="real" data-i18n-en="Real" data-i18n-ar="حقيقي">Real</button><button class="choice-button" type="button" data-account-answer="fake" data-i18n-en="Fake" data-i18n-ar="مزيف">Fake</button></div>
+              <p class="profile-answer" data-profile-feedback aria-live="polite"></p>
+            </article>
+
+            <article class="fake-profile-card" data-account-profile data-answer="fake" data-explanation-en="Fake: a fresh account promises a free phone and asks for a password. Real giveaways never need your password." data-explanation-ar="مزيف: حساب جديد يعد بهاتف مجاني ويطلب كلمة المرور. الجوائز الحقيقية لا تحتاج كلمة مرورك.">
+              <div class="fake-profile-head"><span class="profile-monogram" aria-hidden="true">PC</span><div><h3>Prize Center</h3><p>@win_phone_now_884</p></div><span class="account-age" data-i18n-en="Joined today" data-i18n-ar="انضم اليوم">Joined today</span></div>
+              <p data-i18n-en="YOU WON! Send your password in the next 10 minutes to claim a new phone." data-i18n-ar="لقد ربحت! أرسل كلمة مرورك خلال 10 دقائق لاستلام هاتف جديد.">YOU WON! Send your password in the next 10 minutes to claim a new phone.</p>
+              <div class="profile-signal-row"><span data-i18n-en="1 post" data-i18n-ar="منشور واحد">1 post</span><span data-i18n-en="urgent prize" data-i18n-ar="جائزة عاجلة">urgent prize</span></div>
+              <div class="choice-row"><button class="choice-button" type="button" data-account-answer="real" data-i18n-en="Real" data-i18n-ar="حقيقي">Real</button><button class="choice-button" type="button" data-account-answer="fake" data-i18n-en="Fake" data-i18n-ar="مزيف">Fake</button></div>
+              <p class="profile-answer" data-profile-feedback aria-live="polite"></p>
+            </article>
+
+            <article class="fake-profile-card" data-account-profile data-answer="fake" data-explanation-en="Fake: the school logo is copied, the account has one post, and its link asks students to sign in outside the official school site." data-explanation-ar="مزيف: شعار المدرسة منسوخ والحساب يملك منشورا واحدا ورابطه يطلب من الطلاب تسجيل الدخول خارج موقع المدرسة الرسمي.">
+              <div class="fake-profile-head"><span class="profile-monogram" aria-hidden="true">SH</span><div><h3>School Help Desk</h3><p>@alnoor_helpdesk2</p></div><span class="account-age" data-i18n-en="New account" data-i18n-ar="حساب جديد">New account</span></div>
+              <p data-i18n-en="Your student access expires tonight. Confirm your school login through our link." data-i18n-ar="ينتهي دخولك الطلابي الليلة. أكد حساب المدرسة عبر رابطنا.">Your student access expires tonight. Confirm your school login through our link.</p>
+              <div class="profile-signal-row"><span data-i18n-en="copied logo" data-i18n-ar="شعار منسوخ">copied logo</span><span data-i18n-en="login link" data-i18n-ar="رابط دخول">login link</span></div>
+              <div class="choice-row"><button class="choice-button" type="button" data-account-answer="real" data-i18n-en="Real" data-i18n-ar="حقيقي">Real</button><button class="choice-button" type="button" data-account-answer="fake" data-i18n-en="Fake" data-i18n-ar="مزيف">Fake</button></div>
+              <p class="profile-answer" data-profile-feedback aria-live="polite"></p>
+            </article>
+
+            <article class="fake-profile-card" data-account-profile data-answer="real" data-explanation-en="Likely real: a long, ordinary posting history with book discussions and no request for money, links, or private details." data-explanation-ar="غالبا حقيقي: تاريخ طويل وطبيعي من نقاشات الكتب بلا طلب للمال أو الروابط أو التفاصيل الخاصة.">
+              <div class="fake-profile-head"><span class="profile-monogram" aria-hidden="true">NR</span><div><h3>Nour Reads</h3><p>@nour.reads</p></div><span class="account-age" data-i18n-en="Since 2020" data-i18n-ar="منذ 2020">Since 2020</span></div>
+              <p data-i18n-en="Weekly book notes, library photos, and slow conversations about stories." data-i18n-ar="ملاحظات أسبوعية عن الكتب وصور المكتبة ونقاشات هادئة عن القصص.">Weekly book notes, library photos, and slow conversations about stories.</p>
+              <div class="profile-signal-row"><span data-i18n-en="312 posts" data-i18n-ar="312 منشورا">312 posts</span><span data-i18n-en="normal activity" data-i18n-ar="نشاط طبيعي">normal activity</span></div>
+              <div class="choice-row"><button class="choice-button" type="button" data-account-answer="real" data-i18n-en="Real" data-i18n-ar="حقيقي">Real</button><button class="choice-button" type="button" data-account-answer="fake" data-i18n-en="Fake" data-i18n-ar="مزيف">Fake</button></div>
+              <p class="profile-answer" data-profile-feedback aria-live="polite"></p>
+            </article>
+
+            <article class="fake-profile-card" data-account-profile data-answer="fake" data-explanation-en="Fake: it claims to be a friend but has no shared contacts, a stock-looking photo, and asks for money immediately." data-explanation-ar="مزيف: يدعي أنه صديق لكن بلا معارف مشتركين وصورته تبدو جاهزة ويطلب المال فورا.">
+              <div class="fake-profile-head"><span class="profile-monogram" aria-hidden="true">MB</span><div><h3>Maya Backup</h3><p>@maya_new_account_01</p></div><span class="account-age" data-i18n-en="3 hours old" data-i18n-ar="عمره 3 ساعات">3 hours old</span></div>
+              <p data-i18n-en="My old account broke. I need money now - send it before I lose my phone." data-i18n-ar="تعطل حسابي القديم. أحتاج مالا الآن، أرسله قبل أن أفقد هاتفي.">My old account broke. I need money now - send it before I lose my phone.</p>
+              <div class="profile-signal-row"><span data-i18n-en="no shared contacts" data-i18n-ar="لا معارف مشتركين">no shared contacts</span><span data-i18n-en="asks for money" data-i18n-ar="يطلب المال">asks for money</span></div>
+              <div class="choice-row"><button class="choice-button" type="button" data-account-answer="real" data-i18n-en="Real" data-i18n-ar="حقيقي">Real</button><button class="choice-button" type="button" data-account-answer="fake" data-i18n-en="Fake" data-i18n-ar="مزيف">Fake</button></div>
+              <p class="profile-answer" data-profile-feedback aria-live="polite"></p>
+            </article>
+          </div>
+
+          <div class="fake-quiz-summary">
+            <span class="score-card"><span data-i18n-en="Score" data-i18n-ar="النتيجة">Score</span><strong data-quiz-score>0/5</strong></span>
+            <span class="tag"><strong data-quiz-count>0/5</strong>&nbsp;<span data-i18n-en="answered" data-i18n-ar="تمت الإجابة">answered</span></span>
+            <button class="small-button" type="button" data-reset-account data-i18n-en="Reset all" data-i18n-ar="إعادة الكل">Reset all</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark phishing-simulator-section" aria-labelledby="phishing-sim-title">
+      <div class="section-inner">
+        <div class="tool-panel phishing-sim-panel" data-phishing-sim>
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n-en="Message lab" data-i18n-ar="مختبر الرسائل">Message lab</p>
+            <h2 id="phishing-sim-title" data-i18n-en="Spot the Phishing Message" data-i18n-ar="اكتشف رسالة التصيد">Spot the Phishing Message</h2>
+            <p data-i18n-en="Read one message at a time. Tap the clues that make it unsafe, then check your answer before moving on." data-i18n-ar="اقرأ رسالة واحدة في كل مرة. اضغط على الإشارات التي تجعلها غير آمنة، ثم افحص إجابتك قبل الانتقال.">Read one message at a time. Tap the clues that make it unsafe, then check your answer before moving on.</p>
+          </div>
+
+          <div class="phishing-sim-status">
+            <span class="score-card"><span data-i18n-en="Clues found" data-i18n-ar="الإشارات المكتشفة">Clues found</span><strong data-phishing-score>0/12</strong></span>
+            <span class="tag"><strong data-phishing-count>1/4</strong>&nbsp;<span data-i18n-en="message" data-i18n-ar="رسالة">message</span></span>
+          </div>
+
+          <div class="phishing-stage" data-phishing-stage>
+            <article class="phone-message-card" data-phishing-card>
+              <div class="phone-message-top">
+                <span class="phone-avatar" data-phishing-avatar aria-hidden="true">D</span>
+                <div>
+                  <h3 data-phishing-sender>Delivery Desk</h3>
+                  <p data-phishing-channel>SMS · now</p>
+                </div>
+              </div>
+              <p class="phone-message-body" data-phishing-body>Your package could not be delivered.</p>
+            </article>
+
+            <div class="clue-picker" aria-labelledby="phishing-clues-title">
+              <h3 id="phishing-clues-title" data-i18n-en="Which clues apply?" data-i18n-ar="أي إشارات تنطبق؟">Which clues apply?</h3>
+              <div class="clue-tag-grid" data-phishing-clues></div>
+            </div>
+
+            <div class="phishing-feedback" data-phishing-feedback aria-live="polite"></div>
+
+            <div class="phishing-actions">
+              <button class="button" type="button" data-phishing-check data-i18n-en="Check clues" data-i18n-ar="افحص الإشارات">Check clues</button>
+              <button class="secondary-button" type="button" data-phishing-next disabled data-i18n-en="Next message" data-i18n-ar="الرسالة التالية">Next message</button>
+            </div>
+          </div>
+
+          <div class="phishing-summary" data-phishing-summary hidden>
+            <p class="eyebrow" data-i18n-en="Simulation complete" data-i18n-ar="انتهت المحاكاة">Simulation complete</p>
+            <h3 data-i18n-en="Your phishing radar is warming up." data-i18n-ar="رادار التصيد لديك أصبح أقوى.">Your phishing radar is warming up.</h3>
+            <p data-phishing-summary-copy></p>
+            <button class="button" type="button" data-phishing-reset data-i18n-en="Try again" data-i18n-ar="حاول مرة أخرى">Try again</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft" aria-labelledby="phishing-title">
+      <div class="section-inner content-flow">
+        <div class="content-block">
+          <p class="eyebrow" data-i18n-en="The message wants your reaction" data-i18n-ar="الرسالة تريد رد فعلك">The message wants your reaction</p>
+          <h2 id="phishing-title" data-i18n-en="Phishing and scam messages" data-i18n-ar="رسائل التصيد والاحتيال">Phishing and scam messages</h2>
+          <p data-i18n-en="Phishing is a fake message wearing a trusted name. Its goal is to rush you into clicking, paying, signing in, or sharing a code before you check the sender." data-i18n-ar="التصيد رسالة مزيفة ترتدي اسم جهة موثوقة. هدفها أن تستعجلك للضغط أو الدفع أو تسجيل الدخول أو مشاركة رمز قبل أن تفحص المرسل.">Phishing is a fake message wearing a trusted name. Its goal is to rush you into clicking, paying, signing in, or sharing a code before you check the sender.</p>
+
+          <div class="scam-message-grid">
+            <article class="message-example"><div class="message-sender"><strong data-i18n-en="Parcel update" data-i18n-ar="تحديث الطرد">Parcel update</strong><span>SMS</span></div><p class="chat-bubble" data-i18n-en="Delivery failed. Pay 2.50 now at parcel-fix.click or your package will be returned." data-i18n-ar="فشل التسليم. ادفع 2.50 الآن عبر parcel-fix.click وإلا سيعاد طردك.">Delivery failed. Pay 2.50 now at parcel-fix.click or your package will be returned.</p><small data-i18n-en="Clue: surprise fee + strange domain" data-i18n-ar="الدليل: رسم مفاجئ + نطاق غريب">Clue: surprise fee + strange domain</small></article>
+            <article class="message-example"><div class="message-sender"><strong data-i18n-en="Account confirmation" data-i18n-ar="تأكيد الحساب">Account confirmation</strong><span>DM</span></div><p class="chat-bubble" data-i18n-en="Your account closes in 10 minutes. Reply with the 6-digit code we just sent." data-i18n-ar="سيغلق حسابك خلال 10 دقائق. أرسل رمز التحقق المكون من 6 أرقام.">Your account closes in 10 minutes. Reply with the 6-digit code we just sent.</p><small data-i18n-en="Clue: countdown + asks for a code" data-i18n-ar="الدليل: عد تنازلي + طلب رمز">Clue: countdown + asks for a code</small></article>
+            <article class="message-example"><div class="message-sender"><strong data-i18n-en="Prize winner" data-i18n-ar="الفائز بالجائزة">Prize winner</strong><span>Chat</span></div><p class="chat-bubble" data-i18n-en="Congratulations! You won a new phone. Send your full name, address, and card number to claim it." data-i18n-ar="مبروك! ربحت هاتفا جديدا. أرسل اسمك الكامل وعنوانك ورقم بطاقتك لاستلامه.">Congratulations! You won a new phone. Send your full name, address, and card number to claim it.</p><small data-i18n-en="Clue: unexpected prize + private details" data-i18n-ar="الدليل: جائزة غير متوقعة + تفاصيل خاصة">Clue: unexpected prize + private details</small></article>
+            <article class="message-example"><div class="message-sender"><strong data-i18n-en="Bank warning" data-i18n-ar="تحذير البنك">Bank warning</strong><span>SMS</span></div><p class="chat-bubble" data-i18n-en="Your bank account is compromised. Sign in through secure-bank-check.example immediately." data-i18n-ar="حسابك البنكي مخترق. سجل الدخول فورا عبر secure-bank-check.example.">Your bank account is compromised. Sign in through secure-bank-check.example immediately.</p><small data-i18n-en="Clue: panic language + unofficial link" data-i18n-ar="الدليل: لغة تخويف + رابط غير رسمي">Clue: panic language + unofficial link</small></article>
+          </div>
+          <p class="callout" data-i18n-en="Do not use the message link. Open the official app or type the real website address yourself." data-i18n-ar="لا تستخدم رابط الرسالة. افتح التطبيق الرسمي أو اكتب عنوان الموقع الحقيقي بنفسك.">Do not use the message link. Open the official app or type the real website address yourself.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light" aria-labelledby="privacy-walkthrough-title">
+      <div class="section-inner content-flow">
+        <div class="content-block">
+          <h2 id="privacy-walkthrough-title" data-i18n-en="Privacy settings walkthrough" data-i18n-ar="خطوات إعدادات الخصوصية">Privacy settings walkthrough</h2>
+          <p data-i18n-en="Menu names change over time, but these are the three controls to look for on every platform: audience, messages, and activity status." data-i18n-ar="قد تتغير أسماء القوائم مع الوقت، لكن ابحث دائما عن ثلاثة عناصر: الجمهور والرسائل وحالة النشاط.">Menu names change over time, but these are the three controls to look for on every platform: audience, messages, and activity status.</p>
+          <div class="platform-guide-grid">
+            <article class="platform-guide"><h3>Instagram</h3><ol><li data-i18n-en="Make the account private." data-i18n-ar="اجعل الحساب خاصا.">Make the account private.</li><li data-i18n-en="Limit message requests and story replies." data-i18n-ar="قيّد طلبات الرسائل والردود على القصص.">Limit message requests and story replies.</li><li data-i18n-en="Hide activity status if you do not want others tracking when you are online." data-i18n-ar="أخف حالة النشاط إن لم ترد للآخرين معرفة وقت اتصالك.">Hide activity status if you do not want others tracking when you are online.</li></ol></article>
+            <article class="platform-guide"><h3>Facebook</h3><ol><li data-i18n-en="Set future posts to Friends." data-i18n-ar="اجعل المنشورات القادمة للأصدقاء.">Set future posts to Friends.</li><li data-i18n-en="Review tags before they appear on your profile." data-i18n-ar="راجع الإشارات قبل ظهورها على ملفك.">Review tags before they appear on your profile.</li><li data-i18n-en="Limit message delivery from strangers." data-i18n-ar="قيّد وصول رسائل الغرباء.">Limit message delivery from strangers.</li></ol></article>
+            <article class="platform-guide"><h3>WhatsApp</h3><ol><li data-i18n-en="Limit profile photo and About to contacts." data-i18n-ar="اجعل صورة الملف والنبذة لجهات الاتصال.">Limit profile photo and About to contacts.</li><li data-i18n-en="Control who can add you to groups." data-i18n-ar="تحكم بمن يستطيع إضافتك إلى المجموعات.">Control who can add you to groups.</li><li data-i18n-en="Hide last seen and online status from strangers." data-i18n-ar="أخف آخر ظهور وحالة الاتصال عن الغرباء.">Hide last seen and online status from strangers.</li></ol></article>
+            <article class="platform-guide"><h3>TikTok</h3><ol><li data-i18n-en="Use a private account when appropriate." data-i18n-ar="استخدم حسابا خاصا عند الحاجة.">Use a private account when appropriate.</li><li data-i18n-en="Limit direct messages, comments, mentions, and tags." data-i18n-ar="قيّد الرسائل والتعليقات والإشارات والعلامات.">Limit direct messages, comments, mentions, and tags.</li><li data-i18n-en="Turn off activity status if you prefer not to show when you are online." data-i18n-ar="أوقف حالة النشاط إن كنت تفضل عدم إظهار وقت اتصالك.">Turn off activity status if you prefer not to show when you are online.</li></ol></article>
+          </div>
+        </div>
+
+        <div class="safe-messaging-grid">
+          <article class="messaging-list messaging-list--do"><h2 data-i18n-en="Do" data-i18n-ar="افعل">Do</h2><ul><li data-i18n-en="Verify unusual requests through a contact method you already trust." data-i18n-ar="تحقق من الطلبات الغريبة عبر وسيلة تواصل تثق بها مسبقا.">Verify unusual requests through a contact method you already trust.</li><li data-i18n-en="Block and report accounts that pressure, threaten, or impersonate." data-i18n-ar="احظر وبلّغ عن الحسابات التي تضغط أو تهدد أو تنتحل.">Block and report accounts that pressure, threaten, or impersonate.</li><li data-i18n-en="Tell a trusted adult when a conversation feels unsafe." data-i18n-ar="أخبر شخصا بالغا تثق به عندما تبدو المحادثة غير آمنة.">Tell a trusted adult when a conversation feels unsafe.</li></ul></article>
+          <article class="messaging-list messaging-list--dont"><h2 data-i18n-en="Do not" data-i18n-ar="لا تفعل">Do not</h2><ul><li data-i18n-en="Share passwords, verification codes, or recovery links." data-i18n-ar="لا تشارك كلمات المرور أو رموز التحقق أو روابط الاسترداد.">Share passwords, verification codes, or recovery links.</li><li data-i18n-en="Send money because a new account claims to be a friend." data-i18n-ar="لا ترسل المال لأن حسابا جديدا يدعي أنه صديق.">Send money because a new account claims to be a friend.</li><li data-i18n-en="Move a suspicious chat to a more private app." data-i18n-ar="لا تنقل محادثة مشبوهة إلى تطبيق أكثر خصوصية.">Move a suspicious chat to a more private app.</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark module-finish-section">
+      <div class="section-inner">
+        <div class="complete-action module-finish">
+          <button class="button" type="button" data-complete-module="module3" data-i18n-en="Mark this module complete" data-i18n-ar="علّم هذه الوحدة كمكتملة">Mark this module complete</button>
+          <span class="complete-note" data-i18n-en="You checked profile history, slowed down scam messages, and reviewed privacy controls. Progress is saved only in this browser." data-i18n-ar="فحصت تاريخ الحسابات وأبطأت رسائل الاحتيال وراجعت إعدادات الخصوصية. يتم حفظ التقدم في هذا المتصفح فقط.">You checked profile history, slowed down scam messages, and reviewed privacy controls. Progress is saved only in this browser.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p>Amaan / أمان Cybersecurity</p>
+        <span data-i18n-en="Practical cyber safety for everyday decisions." data-i18n-ar="أمان رقمي عملي لقرارات الحياة اليومية.">Practical cyber safety for everyday decisions.</span>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-link-group">
+          <h2 data-i18n-en="Modules" data-i18n-ar="الوحدات">Modules</h2>
+          <a href="module1/index.html" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</a>
+          <a href="module2/index.html" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</a>
+          <a aria-current="page" href="module3/index.html" data-i18n-en="Social" data-i18n-ar="التواصل">Social</a>
+          <a href="module4/index.html" data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</a>
+        </div>
+        <div class="footer-link-group">
+          <h2 data-i18n-en="Site" data-i18n-ar="الموقع">Site</h2>
+          <a href="resources/index.html" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</a>
+          <a href="contact/index.html" data-i18n-en="Contact" data-i18n-ar="تواصل">Contact</a>
+          <a href="module3/index.html#top" data-i18n-en="Back to top" data-i18n-ar="العودة للأعلى">Back to top</a>
+        </div>
+        <button class="small-button install-button" type="button" hidden data-install-app data-i18n-en="Install app" data-i18n-ar="تثبيت التطبيق">Install app</button>
+      </div>
+      <p class="footer-transparency" data-i18n-en="Built with AI assistance as part of a student project. All educational content was reviewed and curated by the creator." data-i18n-ar="بُني هذا الموقع بمساعدة أدوات الذكاء الاصطناعي ضمن مشروع طلابي. راجع صاحب المشروع جميع المواد التعليمية واختارها بعناية.">Built with AI assistance as part of a student project. All educational content was reviewed and curated by the creator.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

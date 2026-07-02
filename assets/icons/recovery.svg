@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Account recovery</title>
+  <path d="M15 33a17 17 0 1129 12" fill="none" stroke="#39d5ff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M15 33H7l8 9 8-9h-8z" fill="#53e0a4"/>
+  <rect x="24" y="26" width="28" height="24" rx="5" fill="#102338" stroke="#ffd166" stroke-width="4"/>
+  <path d="M31 26v-5a7 7 0 0114 0v5" fill="none" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+</svg>

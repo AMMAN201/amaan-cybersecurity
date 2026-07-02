@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Social safety</title>
+  <circle cx="22" cy="23" r="10" fill="#102338" stroke="#39d5ff" stroke-width="4"/>
+  <circle cx="45" cy="19" r="7" fill="#102338" stroke="#53e0a4" stroke-width="4"/>
+  <circle cx="43" cy="43" r="9" fill="#102338" stroke="#ffd166" stroke-width="4"/>
+  <path d="M30 25l8-3M28 31l8 8" stroke="#7a91a8" stroke-width="4" stroke-linecap="round"/>
+</svg>

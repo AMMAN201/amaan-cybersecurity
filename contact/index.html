@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/amaan-cybersecurity/">
+  <title>Contact | Amaan Cybersecurity</title>
+  <meta name="description" content="Contact Amaan Cybersecurity with a question, feedback, or a website issue.">
+  <meta property="og:title" content="Contact | Amaan Cybersecurity">
+  <meta property="og:description" content="Questions, feedback, and website issue reports for Amaan Cybersecurity.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-card.svg">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("amaanTheme");
+        let parsed = saved;
+        try { parsed = JSON.parse(saved); } catch (error) {}
+        const systemDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const theme = parsed === "dark" || parsed === "light" ? parsed : systemDark ? "dark" : "light";
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="contact/index.html#main" data-i18n-en="Skip to content" data-i18n-ar="تجاوز إلى المحتوى">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Amaan Cybersecurity home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-title"><span>Amaan / أمان</span><small>Cybersecurity</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" data-i18n-en="Menu" data-i18n-ar="القائمة">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n-en="Home" data-i18n-ar="الرئيسية">Home</a></li>
+        <li><a href="module1/index.html" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</a></li>
+        <li><a href="module2/index.html" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</a></li>
+        <li><a href="module3/index.html" data-i18n-en="Social" data-i18n-ar="التواصل">Social</a></li>
+        <li><a href="module4/index.html" data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</a></li>
+        <li><a href="resources/index.html" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</a></li>
+        <li><a aria-current="page" href="contact/index.html" data-i18n-en="Contact" data-i18n-ar="تواصل">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" data-theme-light-label-en="Light" data-theme-light-label-ar="فاتح" data-theme-dark-label-en="Dark" data-theme-dark-label-ar="داكن" data-theme-light-aria-en="Light mode active. Switch to dark mode" data-theme-light-aria-ar="الوضع الفاتح مفعل. بدّل إلى الوضع الداكن" data-theme-dark-aria-en="Dark mode active. Switch to light mode" data-theme-dark-aria-ar="الوضع الداكن مفعل. بدّل إلى الوضع الفاتح">
+        <span class="theme-toggle-icon" aria-hidden="true"></span>
+        <span class="theme-toggle-text" data-theme-toggle-text data-i18n-en="Dark" data-i18n-ar="داكن">Dark</span>
+      </button>
+      <button class="language-toggle" type="button" aria-label="Change language">عربي</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow" data-i18n-en="Contact Amaan" data-i18n-ar="تواصل مع أمان">Contact Amaan</p>
+        <h1 data-i18n-en="Get in touch" data-i18n-ar="تواصل معنا">Get in touch</h1>
+        <p data-i18n-en="Have a question, a useful idea, or something on the site that is not working? Send us a note." data-i18n-ar="لديك سؤال، أو فكرة مفيدة، أو وجدت شيئا لا يعمل في الموقع؟ أرسل لنا رسالة.">Have a question, a useful idea, or something on the site that is not working? Send us a note.</p>
+      </div>
+    </section>
+
+    <section class="section light" aria-labelledby="contact-email-title">
+      <div class="section-inner content-flow">
+        <div class="section-heading">
+          <h2 id="contact-email-title" data-i18n-en="Email the project" data-i18n-ar="راسل المشروع">Email the project</h2>
+          <p data-i18n-en="Use this address for questions, feedback, or to report an issue with Amaan Cybersecurity." data-i18n-ar="استخدم هذا العنوان للأسئلة والملاحظات أو للإبلاغ عن مشكلة في موقع أمان للأمن السيبراني.">Use this address for questions, feedback, or to report an issue with Amaan Cybersecurity.</p>
+        </div>
+        <div class="contact-panel">
+          <p class="eyebrow" data-i18n-en="Direct email" data-i18n-ar="البريد المباشر">Direct email</p>
+          <!-- TODO: replace with real contact email -->
+          <a class="contact-address" href="mailto:contact@amaan-cybersecurity.example">contact@amaan-cybersecurity.example</a>
+          <p data-i18n-en="This placeholder address is kept in one obvious spot so it can be replaced before launch." data-i18n-ar="وُضع هذا العنوان التجريبي في مكان واضح ليسهل استبداله قبل إطلاق الموقع.">This placeholder address is kept in one obvious spot so it can be replaced before launch.</p>
+          <div class="project-transparency">
+            <p class="eyebrow" data-i18n-en="Project transparency" data-i18n-ar="شفافية المشروع">Project transparency</p>
+            <h2 data-i18n-en="Student-built, AI-assisted" data-i18n-ar="بناه طالب بمساعدة الذكاء الاصطناعي">Student-built, AI-assisted</h2>
+            <p data-i18n-en="Amaan was created by a student for the Al Nayzak competition. AI tools supported the website's design and development; the creator selected and reviewed the cybersecurity lessons and made the educational decisions. The goal is to make practical online safety easier to access across the community." data-i18n-ar="أنشأ طالب موقع أمان للمشاركة في مسابقة النيزك. ساعدت أدوات الذكاء الاصطناعي في تصميم الموقع وتطويره، بينما اختار صاحب المشروع دروس الأمن السيبراني وراجعها واتخذ القرارات التعليمية. والهدف هو جعل الأمان العملي على الإنترنت أسهل وصولا إلى أفراد المجتمع.">Amaan was created by a student for the Al Nayzak competition. AI tools supported the website's design and development; the creator selected and reviewed the cybersecurity lessons and made the educational decisions. The goal is to make practical online safety easier to access across the community.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p>Amaan / أمان Cybersecurity</p>
+        <span data-i18n-en="Practical cyber safety for everyday decisions." data-i18n-ar="أمان رقمي عملي لقرارات الحياة اليومية.">Practical cyber safety for everyday decisions.</span>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-link-group">
+          <h2 data-i18n-en="Modules" data-i18n-ar="الوحدات">Modules</h2>
+          <a href="module1/index.html" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</a>
+          <a href="module2/index.html" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</a>
+          <a href="module3/index.html" data-i18n-en="Social" data-i18n-ar="التواصل">Social</a>
+          <a href="module4/index.html" data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</a>
+        </div>
+        <div class="footer-link-group">
+          <h2 data-i18n-en="Site" data-i18n-ar="الموقع">Site</h2>
+          <a href="resources/index.html" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</a>
+          <a aria-current="page" href="contact/index.html" data-i18n-en="Contact" data-i18n-ar="تواصل">Contact</a>
+          <a href="contact/index.html#top" data-i18n-en="Back to top" data-i18n-ar="العودة للأعلى">Back to top</a>
+        </div>
+        <button class="small-button install-button" type="button" hidden data-install-app data-i18n-en="Install app" data-i18n-ar="تثبيت التطبيق">Install app</button>
+      </div>
+      <p class="footer-transparency" data-i18n-en="Built with AI assistance as part of a student project. All educational content was reviewed and curated by the creator." data-i18n-ar="بُني هذا الموقع بمساعدة أدوات الذكاء الاصطناعي ضمن مشروع طلابي. راجع صاحب المشروع جميع المواد التعليمية واختارها بعناية.">Built with AI assistance as part of a student project. All educational content was reviewed and curated by the creator.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

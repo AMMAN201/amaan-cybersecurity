@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Amaan Cybersecurity</title>
+  <desc id="desc">A warm dark teal and copper brand card for Amaan Cybersecurity.</desc>
+  <rect width="1200" height="630" fill="#1b2420"/>
+  <path d="M0 458h1200v172H0z" fill="#0f4a43"/>
+  <path d="M112 92h976v360H112z" fill="#fff8ea" stroke="#c87532" stroke-width="10"/>
+  <text x="154" y="220" fill="#1c2421" font-family="Georgia, serif" font-size="82" font-weight="700">Amaan / أمان</text>
+  <text x="154" y="318" fill="#c87532" font-family="Georgia, serif" font-size="76" font-weight="700">Cybersecurity</text>
+  <text x="154" y="392" fill="#5e6f65" font-family="Arial, sans-serif" font-size="34">Cyber safety for messy real life.</text>
+  <text x="826" y="565" fill="#fff8ea" font-family="Georgia, serif" font-size="88" font-weight="700">أمان</text>
+</svg>

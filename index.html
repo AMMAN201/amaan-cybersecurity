@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/amaan-cybersecurity/">
+  <title>Amaan / أمان Cybersecurity</title>
+  <meta name="description" content="A bilingual cyber safety site for teens, parents, and teachers who want practical help for real online moments.">
+  <meta property="og:title" content="Amaan / أمان Cybersecurity">
+  <meta property="og:description" content="Practical cyber safety lessons for privacy, passwords, scams, and account recovery.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-card.svg">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("amaanTheme");
+        let parsed = saved;
+        try { parsed = JSON.parse(saved); } catch (error) {}
+        const systemDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const theme = parsed === "dark" || parsed === "light" ? parsed : systemDark ? "dark" : "light";
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top" class="home-page">
+  <a class="skip-link" href="index.html#main" data-i18n-en="Skip to content" data-i18n-ar="تجاوز إلى المحتوى">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Amaan Cybersecurity home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-title">
+          <span>Amaan / أمان</span>
+          <small>Cybersecurity</small>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" data-i18n-en="Menu" data-i18n-ar="القائمة">Menu</button>
+      <ul class="nav-links">
+        <li><a aria-current="page" href="index.html" data-i18n-en="Home" data-i18n-ar="الرئيسية">Home</a></li>
+        <li><a href="module1/index.html" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</a></li>
+        <li><a href="module2/index.html" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</a></li>
+        <li><a href="module3/index.html" data-i18n-en="Social" data-i18n-ar="التواصل">Social</a></li>
+        <li><a href="module4/index.html" data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</a></li>
+        <li><a href="resources/index.html" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</a></li>
+        <li><a href="contact/index.html" data-i18n-en="Contact" data-i18n-ar="تواصل">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" data-theme-light-label-en="Light" data-theme-light-label-ar="فاتح" data-theme-dark-label-en="Dark" data-theme-dark-label-ar="داكن" data-theme-light-aria-en="Light mode active. Switch to dark mode" data-theme-light-aria-ar="الوضع الفاتح مفعل. بدّل إلى الوضع الداكن" data-theme-dark-aria-en="Dark mode active. Switch to light mode" data-theme-dark-aria-ar="الوضع الداكن مفعل. بدّل إلى الوضع الفاتح">
+        <span class="theme-toggle-icon" aria-hidden="true"></span>
+        <span class="theme-toggle-text" data-theme-toggle-text data-i18n-en="Dark" data-i18n-ar="داكن">Dark</span>
+      </button>
+      <button class="language-toggle" type="button" aria-label="Change language">عربي</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--home">
+      <div class="hero-inner">
+        <div class="hero-copy hero-field">
+          <p class="hero-kicker" data-i18n-en="Cyber safety for messy real life" data-i18n-ar="أمان رقمي للحياة اليومية كما هي">Cyber safety for messy real life</p>
+          <h1>
+            <span>Amaan / أمان</span>
+            <span class="hero-title-mark">Cybersecurity</span>
+          </h1>
+          <p data-i18n-en="A weird DM. A password reset you did not ask for. A profile that says a little too much. Amaan turns those moments into small, clear moves you can actually remember." data-i18n-ar="رسالة غريبة. رابط استرداد لم تطلبه. حساب يكشف أكثر مما يجب. أمان يحول هذه اللحظات إلى خطوات صغيرة وواضحة يمكن تذكرها وقت الحاجة.">A weird DM. A password reset you did not ask for. A profile that says a little too much. Amaan turns those moments into small, clear moves you can actually remember.</p>
+          <p class="hero-manifesto" data-i18n-en="Private does not mean scared. It means you choose what leaves your circle." data-i18n-ar="الخصوصية ليست خوفا. الخصوصية أن تختار ما يخرج من دائرتك وما يبقى فيها.">Private does not mean scared. It means you choose what leaves your circle.</p>
+          <div class="hero-actions">
+            <a class="button" href="module1/index.html" data-i18n-en="Start with privacy" data-i18n-ar="ابدأ بالخصوصية">Start with privacy</a>
+            <a class="ghost-button" href="index.html#progress" data-i18n-en="Check progress" data-i18n-ar="راجع التقدم">Check progress</a>
+          </div>
+        </div>
+        <div class="signal-board" aria-label="Amaan field notes">
+          <div class="signal-strip">
+            <span data-i18n-en="Field note 01" data-i18n-ar="ملاحظة 01">Field note 01</span>
+            <span data-i18n-en="Stay calm. Verify first." data-i18n-ar="اهدأ. تحقق أولا.">Stay calm. Verify first.</span>
+          </div>
+          <div class="signal-note">
+            <small data-i18n-en="Oversharing clue" data-i18n-ar="دليل مشاركة زائدة">Oversharing clue</small>
+            <strong data-i18n-en="Your birthday is not harmless when it sits beside your school and city." data-i18n-ar="تاريخ ميلادك ليس تفصيلا عاديا عندما يظهر بجانب مدرستك ومدينتك.">Your birthday is not harmless when it sits beside your school and city.</strong>
+          </div>
+          <div class="signal-note offset">
+            <small data-i18n-en="Password habit" data-i18n-ar="عادة كلمة مرور">Password habit</small>
+            <strong data-i18n-en="One reused password can turn one leak into five open doors." data-i18n-ar="كلمة مرور مكررة قد تحول تسريبا واحدا إلى خمسة أبواب مفتوحة.">One reused password can turn one leak into five open doors.</strong>
+          </div>
+          <div class="hero-rules">
+            <div class="hero-rule"><b>01</b><span data-i18n-en="Share less, explain less." data-i18n-ar="شارك أقل. اشرح أقل.">Share less, explain less.</span></div>
+            <div class="hero-rule"><b>02</b><span data-i18n-en="Passwords get their own keys." data-i18n-ar="لكل حساب مفتاحه.">Passwords get their own keys.</span></div>
+            <div class="hero-rule"><b>03</b><span data-i18n-en="Panic helps the scammer." data-i18n-ar="الهلع يساعد المحتال.">Panic helps the scammer.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light module-section" aria-labelledby="modules-title">
+      <div class="section-inner">
+        <div class="module-intro">
+          <div>
+            <p class="eyebrow" data-i18n-en="Four routes, one safer routine" data-i18n-ar="أربع مسارات لروتين أكثر أمانا">Four routes, one safer routine</p>
+            <h2 id="modules-title" data-i18n-en="Choose the problem in front of you" data-i18n-ar="اختر المشكلة التي أمامك الآن">Choose the problem in front of you</h2>
+            <p data-i18n-en="You do not need to become a hacker to protect yourself. Start with the thing that feels closest: a public profile, a weak password, a suspicious account, or a hacked login." data-i18n-ar="لست بحاجة أن تصبح خبير اختراق حتى تحمي نفسك. ابدأ بما يشبه موقفك الآن: ملف عام، كلمة مرور ضعيفة، حساب مشبوه، أو دخول مخترق.">You do not need to become a hacker to protect yourself. Start with the thing that feels closest: a public profile, a weak password, a suspicious account, or a hacked login.</p>
+          </div>
+          <aside class="module-stamp" data-i18n-en="Built for students, parents, and teachers who need answers before the next notification arrives." data-i18n-ar="مصمم للطلاب والأهل والمعلمين الذين يحتاجون جوابا قبل وصول الإشعار التالي.">Built for students, parents, and teachers who need answers before the next notification arrives.</aside>
+        </div>
+
+        <div class="module-routes">
+          <article class="module-route">
+            <span class="route-number">01</span>
+            <div class="route-copy">
+              <p class="route-meta" data-i18n-en="Profile cleanup" data-i18n-ar="تنظيف الملف الشخصي">Profile cleanup</p>
+              <h3 data-i18n-en="Digital Privacy" data-i18n-ar="الخصوصية الرقمية">Digital Privacy</h3>
+              <p data-i18n-en="Find the tiny details that make a stranger's job easier: birthdays, schools, live locations, phone numbers, and family clues." data-i18n-ar="اكتشف التفاصيل الصغيرة التي تسهل عمل الغريب: تاريخ ميلاد، مدرسة، موقع مباشر، رقم هاتف، أو معلومة عن العائلة.">Find the tiny details that make a stranger's job easier: birthdays, schools, live locations, phone numbers, and family clues.</p>
+            </div>
+            <a class="button route-action" href="module1/index.html" data-i18n-en="Open" data-i18n-ar="افتح">Open</a>
+          </article>
+
+          <article class="module-route">
+            <span class="route-number">02</span>
+            <div class="route-copy">
+              <p class="route-meta" data-i18n-en="Account lockup" data-i18n-ar="تقوية قفل الحساب">Account lockup</p>
+              <h3 data-i18n-en="Password Security" data-i18n-ar="أمان كلمات المرور">Password Security</h3>
+              <p data-i18n-en="Turn passwords from guessable leftovers into separate keys, then test one safely without sending it anywhere." data-i18n-ar="حوّل كلمات المرور من بقايا سهلة التخمين إلى مفاتيح منفصلة، ثم اختبر واحدة بأمان دون إرسالها لأي مكان.">Turn passwords from guessable leftovers into separate keys, then test one safely without sending it anywhere.</p>
+            </div>
+            <a class="button route-action" href="module2/index.html" data-i18n-en="Open" data-i18n-ar="افتح">Open</a>
+          </article>
+
+          <article class="module-route">
+            <span class="route-number">03</span>
+            <div class="route-copy">
+              <p class="route-meta" data-i18n-en="Scam radar" data-i18n-ar="رادار الاحتيال">Scam radar</p>
+              <h3 data-i18n-en="Social Media Safety" data-i18n-ar="أمان التواصل الاجتماعي">Social Media Safety</h3>
+              <p data-i18n-en="Read profiles and messages like evidence. New account, urgent prize, strange link, copied photo: each clue has a job." data-i18n-ar="اقرأ الحسابات والرسائل كأنها أدلة. حساب جديد، جائزة عاجلة، رابط غريب، صورة منسوخة: كل إشارة لها معنى.">Read profiles and messages like evidence. New account, urgent prize, strange link, copied photo: each clue has a job.</p>
+            </div>
+            <a class="button route-action" href="module3/index.html" data-i18n-en="Open" data-i18n-ar="افتح">Open</a>
+          </article>
+
+          <article class="module-route">
+            <span class="route-number">04</span>
+            <div class="route-copy">
+              <p class="route-meta" data-i18n-en="Recovery drill" data-i18n-ar="تدريب الاستعادة">Recovery drill</p>
+              <h3 data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</h3>
+              <p data-i18n-en="When panic wants the keyboard, use an order: secure email, change passwords, remove sessions, check activity, turn on 2FA." data-i18n-ar="عندما يريد الهلع أن يمسك لوحة المفاتيح، استخدم ترتيبا واضحا: أمّن البريد، غيّر الكلمات، احذف الجلسات، راجع النشاط، فعّل المصادقة.">When panic wants the keyboard, use an order: secure email, change passwords, remove sessions, check activity, turn on 2FA.</p>
+            </div>
+            <a class="button route-action" href="module4/index.html" data-i18n-en="Open" data-i18n-ar="افتح">Open</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" id="progress" aria-labelledby="progress-title">
+      <div class="section-inner">
+        <div class="progress-panel">
+          <div class="progress-top">
+            <div>
+              <h2 id="progress-title" data-i18n-en="Your progress" data-i18n-ar="تقدمك">Your progress</h2>
+              <p data-progress-summary>0/4 modules complete</p>
+            </div>
+            <a class="secondary-button" href="resources/index.html" data-i18n-en="Open Resources" data-i18n-ar="افتح الموارد">Open Resources</a>
+          </div>
+          <div class="progress-bar" aria-hidden="true"><div class="progress-fill" data-progress-fill></div></div>
+          <div class="progress-list" aria-label="Module completion">
+            <span class="progress-pill" data-progress-pill="module1" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</span>
+            <span class="progress-pill" data-progress-pill="module2" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</span>
+            <span class="progress-pill" data-progress-pill="module3" data-i18n-en="Social" data-i18n-ar="التواصل">Social</span>
+            <span class="progress-pill" data-progress-pill="module4" data-i18n-en="Recovery" data-i18n-ar="الاستعادة">Recovery</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft" aria-labelledby="why-title">
+      <div class="section-inner why-editorial">
+        <p class="why-large" data-i18n-en="The internet rarely attacks like a movie. It asks one ordinary question at the wrong moment." data-i18n-ar="الاختراق لا يأتي دائما كفيلم. أحيانا يبدأ بسؤال عادي في لحظة غير مناسبة.">The internet rarely attacks like a movie. It asks one ordinary question at the wrong moment.</p>
+        <div class="why-points">
+          <article class="why-point">
+            <h2 id="why-title" data-i18n-en="Why this matters" data-i18n-ar="لماذا هذا مهم">Why this matters</h2>
+            <p data-i18n-en="A scammer does not need your whole life. Sometimes a school name, birthday, and public story are enough to sound believable." data-i18n-ar="المحتال لا يحتاج حياتك كاملة. أحيانا يكفي اسم مدرسة وتاريخ ميلاد وقصة عامة حتى يبدو مقنعا.">A scammer does not need your whole life. Sometimes a school name, birthday, and public story are enough to sound believable.</p>
+          </article>
+          <article class="why-point">
+            <h3 data-i18n-en="Protect the reset button" data-i18n-ar="احم زر الاسترداد">Protect the reset button</h3>
+            <p data-i18n-en="Email is where many accounts go when they forget who owns them. Guard it like the front door." data-i18n-ar="البريد هو المكان الذي تلجأ إليه الحسابات عندما تنسى صاحبها. احمه كأنه الباب الرئيسي.">Email is where many accounts go when they forget who owns them. Guard it like the front door.</p>
+          </article>
+          <article class="why-point">
+            <h3 data-i18n-en="Slow down the urgent message" data-i18n-ar="أبطئ الرسالة العاجلة">Slow down the urgent message</h3>
+            <p data-i18n-en="Real help can wait thirty seconds while you check the sender. Fake help hates that pause." data-i18n-ar="المساعدة الحقيقية تتحمل ثلاثين ثانية حتى تفحص المرسل. المساعدة المزيفة تكره هذا التوقف.">Real help can wait thirty seconds while you check the sender. Fake help hates that pause.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p>Amaan / أمان Cybersecurity</p>
+        <span data-i18n-en="Practical cyber safety for everyday decisions." data-i18n-ar="أمان رقمي عملي لقرارات الحياة اليومية.">Practical cyber safety for everyday decisions.</span>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-link-group">
+          <h2 data-i18n-en="Modules" data-i18n-ar="الوحدات">Modules</h2>
+          <a href="module1/index.html" data-i18n-en="Privacy" data-i18n-ar="الخصوصية">Privacy</a>
+          <a href="module2/index.html" data-i18n-en="Passwords" data-i18n-ar="كلمات المرور">Passwords</a>
+          <a href="module3/index.html" data-i18n-en="Social" data-i18n-ar="التواصل">Social</a>
+          <a href="module4/index.html" data-i18n-en="If Hacked" data-i18n-ar="إذا تم اختراقك">If Hacked</a>
+        </div>
+        <div class="footer-link-group">
+          <h2 data-i18n-en="Site" data-i18n-ar="الموقع">Site</h2>
+          <a href="resources/index.html" data-i18n-en="Resources" data-i18n-ar="الموارد">Resources</a>
+          <a href="contact/index.html" data-i18n-en="Contact" data-i18n-ar="تواصل">Contact</a>
+          <a href="index.html#top" data-i18n-en="Back to top" data-i18n-ar="العودة للأعلى">Back to top</a>
+        </div>
+        <button class="small-button install-button" type="button" hidden data-install-app data-i18n-en="Install app" data-i18n-ar="تثبيت التطبيق">Install app</button>
+      </div>
+      <p class="footer-transparency" data-i18n-en="Built with AI assistance as part of a student project. All educational content was reviewed and curated by the creator." data-i18n-ar="بُني هذا الموقع بمساعدة أدوات الذكاء الاصطناعي ضمن مشروع طلابي. راجع صاحب المشروع جميع المواد التعليمية واختارها بعناية.">Built with AI assistance as part of a student project. All educational content was reviewed and curated by the creator.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
